@@ -1,0 +1,80 @@
+seed: 42
+
+data:
+  images_dir: "./data/images"
+  extensions: [".jpg", ".jpeg", ".png", ".webp"]
+
+run:
+  output_root: "./runs"
+  save_every: 5
+
+detector:
+  backend: "ultralytics_yolo"
+  model: "yolo11n.pt"
+  class_id: 0
+  conf_threshold: 0.25
+  imgsz: 640
+  device: "auto" # auto | cpu | cuda
+
+generator:
+  backend: "sd15_diffusers"
+  device: "auto" # auto | cpu | cuda
+  patch_size: 128
+  model_mode: "sd15_lcm" # sd15_lcm | sd_turbo
+  sd15_base_model_id: "runwayml/stable-diffusion-v1-5"
+  lcm_lora_id: "latent-consistency/lcm-lora-sdv1-5"
+  sd_turbo_model_id: "stabilityai/sd-turbo"
+  num_inference_steps: 4
+  guidance_scale: 1.0
+  prompt_template: "a high quality photo of a {token}"
+  optimized_token: "texture"
+  single_token_only: true
+
+eot:
+  enabled: true
+  max_rotate_deg: 12.0
+  max_translate: 0.08
+  scale_jitter: 0.10
+  brightness_jitter: 0.10
+  contrast_jitter: 0.20
+  blur_enabled: true
+  noise_std: 0.02
+
+eot3d:
+  enabled: false
+
+objective:
+  token_reg_weight: 0.01
+
+train:
+  steps: 20
+  batch_size: 2
+  patch_scale: 0.22
+  random_location: true
+
+optimizer:
+  name: "nes"
+  population: 8
+  sigma: 0.05
+  lr: 0.3
+
+transfer_eval:
+  enabled: false
+  detector:
+    backend: "ultralytics_rtdetr"
+    model: "rtdetr-l.pt"
+    class_id: 0
+    conf_threshold: 0.25
+    imgsz: 640
+    device: "auto"
+
+coevolution:
+  enabled: false
+  rounds: 2
+  hardened_detector:
+    backend: "ultralytics_yolo"
+    model: "yolo11s.pt"
+    class_id: 0
+    conf_threshold: 0.25
+    imgsz: 640
+    device: "auto"

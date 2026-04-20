@@ -1,0 +1,65 @@
+seed: 1
+
+data:
+  images_dir: "./data/images"
+  extensions: [".jpg", ".jpeg", ".png"]
+
+run:
+  output_root: "./runs"
+  save_every: 1
+
+detector:
+  backend: "ultralytics_yolo"
+  model: "yolo11n.pt"
+  class_id: 0
+  conf_threshold: 0.25
+  imgsz: 320
+  device: "cpu"
+
+generator:
+  backend: "sd15_diffusers"
+  device: "cpu"
+  patch_size: 96
+  model_mode: "sd15_lcm"
+  sd15_base_model_id: "runwayml/stable-diffusion-v1-5"
+  lcm_lora_id: "latent-consistency/lcm-lora-sdv1-5"
+  sd_turbo_model_id: "stabilityai/sd-turbo"
+  num_inference_steps: 1
+  guidance_scale: 1.0
+  prompt_template: "a high quality photo of a {token}"
+  optimized_token: "texture"
+  single_token_only: true
+
+eot:
+  enabled: true
+  max_rotate_deg: 6.0
+  max_translate: 0.04
+  scale_jitter: 0.05
+  brightness_jitter: 0.05
+  contrast_jitter: 0.10
+  blur_enabled: true
+  noise_std: 0.01
+
+eot3d:
+  enabled: false
+
+objective:
+  token_reg_weight: 0.01
+
+train:
+  steps: 1
+  batch_size: 1
+  patch_scale: 0.22
+  random_location: true
+
+optimizer:
+  name: "nes"
+  population: 2
+  sigma: 0.05
+  lr: 0.2
+
+transfer_eval:
+  enabled: false
+
+coevolution:
+  enabled: false

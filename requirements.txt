@@ -1,0 +1,10 @@
+numpy
+Pillow
+PyYAML
+torch
+torchvision
+ultralytics
+diffusers
+transformers
+accelerate
+safetensors
