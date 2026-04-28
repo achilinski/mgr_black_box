@@ -61,14 +61,28 @@ class Sd15DiffusersGenerator(GeneratorAdapter):
 
         if self.model_mode == "sd_turbo":
             model_id = self.cfg.get("sd_turbo_model_id", "stabilityai/sd-turbo")
-            pipe = StableDiffusionPipeline.from_pretrained(model_id, torch_dtype=self.torch_dtype)
+            pipe = StableDiffusionPipeline.from_pretrained(
+                model_id,
+                torch_dtype=self.torch_dtype,
+                safety_checker=None,
+                requires_safety_checker=False,
+            )
+            pipe.safety_checker = None
+            pipe.requires_safety_checker = False
             pipe = pipe.to(self.device)
             return pipe
 
         # Default: SD1.5 + LCM-LoRA
         base_model_id = self.cfg.get("sd15_base_model_id", "runwayml/stable-diffusion-v1-5")
         lcm_lora_id = self.cfg.get("lcm_lora_id", "latent-consistency/lcm-lora-sdv1-5")
-        pipe = StableDiffusionPipeline.from_pretrained(base_model_id, torch_dtype=self.torch_dtype)
+        pipe = StableDiffusionPipeline.from_pretrained(
+            base_model_id,
+            torch_dtype=self.torch_dtype,
+            safety_checker=None,
+            requires_safety_checker=False,
+        )
+        pipe.safety_checker = None
+        pipe.requires_safety_checker = False
         pipe.load_lora_weights(lcm_lora_id)
         pipe.scheduler = LCMScheduler.from_config(pipe.scheduler.config)
         pipe = pipe.to(self.device)
@@ -134,9 +148,18 @@ class Sd15DiffusersGenerator(GeneratorAdapter):
         attention_mask = tokenized.attention_mask.to(self.device)
 
         embedding_layer = self.text_encoder.get_input_embeddings()
-        input_embeds = embedding_layer(input_ids)
-        input_embeds[:, self._token_position, :] = input_embeds[:, self._token_position, :] + token_delta
-        text_out = self.text_encoder(inputs_embeds=input_embeds, attention_mask=attention_mask)
+        token_id = int(input_ids[0, self._token_position].item())
+        original_embedding = embedding_layer.weight[token_id].detach().clone()
+
+        # CLIPTextModel forward signatures differ across transformers versions.
+        # Apply the token delta directly to the embedding table for one pass, then restore.
+        with torch.no_grad():
+            embedding_layer.weight[token_id].add_(token_delta.to(embedding_layer.weight.dtype))
+        try:
+            text_out = self.text_encoder(input_ids=input_ids, attention_mask=attention_mask)
+        finally:
+            with torch.no_grad():
+                embedding_layer.weight[token_id].copy_(original_embedding)
         prompt_embeds = text_out.last_hidden_state
 
         # Standard empty negative prompt

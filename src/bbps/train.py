@@ -50,6 +50,7 @@ def run_training(cfg: dict) -> Path:
     dataset = ImageFolderDataset(
         images_dir=str(cfg["data"]["images_dir"]),
         extensions=list(cfg["data"]["extensions"]),
+        target_size=int(cfg["data"].get("image_size", cfg["detector"]["imgsz"])),
     )
     detector = build_detector(cfg["detector"])
     generator = build_generator(cfg["generator"])
@@ -67,16 +68,36 @@ def run_training(cfg: dict) -> Path:
     batch_size = int(cfg["train"]["batch_size"])
     patch_scale = float(cfg["train"]["patch_scale"])
     random_location = bool(cfg["train"]["random_location"])
-    save_every = int(cfg["run"]["save_every"])
+    save_every = max(1, int(cfg["run"].get("save_every", 10)))
+    save_debug_every = int(cfg["run"].get("save_debug_every", 0))
     token_reg_weight = float(cfg["objective"].get("token_reg_weight", 0.0))
     metrics_path = run_dir / "metrics.jsonl"
+    val_cfg = cfg.get("validation", {})
+    val_enabled = bool(val_cfg.get("enabled", False))
+    val_every = max(1, int(val_cfg.get("every", 5)))
+    val_batch_size = max(1, int(val_cfg.get("batch_size", batch_size)))
+    val_random_location = bool(val_cfg.get("random_location", False))
+
+    validation_images: torch.Tensor | None = None
+    best_val_det: float | None = None
+    best_val_step: int | None = None
+    train_eval_images: torch.Tensor | None = None
+    if val_enabled:
+        val_rng = random.Random(int(cfg["seed"]) + 1337)
+        if len(dataset.paths) >= val_batch_size:
+            val_paths = val_rng.sample(dataset.paths, k=val_batch_size)
+        else:
+            val_paths = val_rng.choices(dataset.paths, k=val_batch_size)
+        validation_images = dataset.load_batch(val_paths).to(param_vector.device)
 
     def evaluate_vector(candidate_vector: torch.Tensor) -> float:
+        if train_eval_images is None:
+            raise RuntimeError("Training evaluation batch is not initialized for this step.")
         vector = candidate_vector.to(param_vector.device)
         candidate_params = generator.unflatten_params(vector)
         candidate_patch = generator.render_patch(candidate_params)
 
-        images = dataset.sample_batch(batch_size).to(candidate_patch.device)
+        images = train_eval_images.to(candidate_patch.device)
         patched = apply_patch_batch(images, candidate_patch, patch_scale, random_location)
         transformed = apply_eot2d_batch(patched, cfg["eot"])
         transformed = apply_eot3d_batch(transformed, cfg["eot3d"])
@@ -92,6 +113,8 @@ def run_training(cfg: dict) -> Path:
     save_image(initial_patch.detach().cpu(), run_dir / "patch_step_0000.png")
 
     for step in range(1, steps + 1):
+        # Keep NES perturbation evaluations on a fixed batch per step to reduce noise.
+        train_eval_images = dataset.sample_batch(batch_size).to(param_vector.device)
         param_vector, mean_loss = optimizer.step(param_vector, evaluate_vector)
 
         current_params = generator.unflatten_params(param_vector)
@@ -104,22 +127,43 @@ def run_training(cfg: dict) -> Path:
         token_reg = float(generator.regularization(current_params).item())
         total_obj = det_mean + token_reg_weight * token_reg
 
-        print(
-            f"[step {step:04d}] objective={total_obj:.6f} det={det_mean:.6f} token_reg={token_reg:.6f}"
-        )
-        _save_metric_row(
-            metrics_path,
-            {
-                "step": step,
-                "optimizer_mean_objective": mean_loss,
-                "detector_mean": det_mean,
-                "token_reg": token_reg,
-                "total_objective": total_obj,
-            },
-        )
+        val_det_mean: float | None = None
+        if val_enabled and validation_images is not None and (step % val_every == 0 or step == steps):
+            val_patched = apply_patch_batch(validation_images, current_patch, patch_scale, val_random_location)
+            val_transformed = apply_eot2d_batch(val_patched, cfg["eot"])
+            val_transformed = apply_eot3d_batch(val_transformed, cfg["eot3d"])
+            val_det_mean = float(detector.score_batch(val_transformed).mean().item())
+
+        if val_det_mean is None:
+            print(
+                f"[step {step:04d}] objective={total_obj:.6f} det={det_mean:.6f} token_reg={token_reg:.6f}"
+            )
+        else:
+            print(
+                f"[step {step:04d}] objective={total_obj:.6f} det={det_mean:.6f} "
+                f"val_det={val_det_mean:.6f} token_reg={token_reg:.6f}"
+            )
+
+        row = {
+            "step": step,
+            "optimizer_mean_objective": mean_loss,
+            "detector_mean": det_mean,
+            "token_reg": token_reg,
+            "total_objective": total_obj,
+        }
+        if val_det_mean is not None:
+            row["validation_detector_mean"] = val_det_mean
+            if best_val_det is None or val_det_mean < best_val_det:
+                best_val_det = val_det_mean
+                best_val_step = step
+                save_image(current_patch.detach().cpu(), run_dir / "patch_best_val.png")
+                row["best_validation_detector_mean"] = best_val_det
+                row["best_validation_step"] = best_val_step
+        _save_metric_row(metrics_path, row)
 
         if step % save_every == 0 or step == steps:
             save_image(current_patch.detach().cpu(), run_dir / f"patch_step_{step:04d}.png")
+        if save_debug_every > 0 and (step % save_debug_every == 0 or step == steps):
             _save_debug_grid(run_dir, step, clean, patched, transformed)
 
     final_params = generator.unflatten_params(param_vector)

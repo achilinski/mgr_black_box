@@ -33,6 +33,10 @@ PYTHONPATH="src" python -m bbps.train --config configs/train.yaml
 ## Notes
 
 - Put training images in the folder configured by `data.images_dir`.
+- Training batches are sampled randomly with replacement (not strict epoch traversal).
 - For local CPU testing keep `train.steps` and `optimizer.population` low.
 - On NVIDIA GPU, keep `device: auto` and install a CUDA-enabled PyTorch build.
 - Co-evolution workflow can be enabled with `coevolution.enabled: true`.
+- Control artifact size with `run.save_every` (patch snapshots) and `run.save_debug_every` (clean/patched/transformed debug images; set `0` to disable).
+- Optional fixed validation mini-batch can be enabled with `validation.*` to log `validation_detector_mean` every N steps.
+- When validation is enabled, the trainer saves `patch_best_val.png` whenever `validation_detector_mean` improves.

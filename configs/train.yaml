@@ -7,6 +7,7 @@ data:
 run:
   output_root: "./runs"
   save_every: 5
+  save_debug_every: 0 # 0 disables clean/patched/transformed debug image dumps
 
 detector:
   backend: "ultralytics_yolo"
@@ -44,19 +45,25 @@ eot3d:
   enabled: false
 
 objective:
-  token_reg_weight: 0.01
+  token_reg_weight: 0.005
 
 train:
-  steps: 20
-  batch_size: 2
+  steps: 1000
+  batch_size: 5
   patch_scale: 0.22
   random_location: true
 
 optimizer:
   name: "nes"
   population: 8
-  sigma: 0.05
-  lr: 0.3
+  sigma: 0.03
+  lr: 0.15
+
+validation:
+  enabled: true
+  every: 10
+  batch_size: 4
+  random_location: false
 
 transfer_eval:
   enabled: false
