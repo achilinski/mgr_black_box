@@ -45,13 +45,15 @@ eot3d:
   enabled: false
 
 objective:
-  token_reg_weight: 0.005
+  token_reg_weight: 0.003
 
 train:
   steps: 1000
   batch_size: 5
+  eval_batch_size: 8
   patch_scale: 0.22
   random_location: true
+  placement_mode: "target_box" # random | center | target_box
 
 optimizer:
   name: "nes"
@@ -61,8 +63,11 @@ optimizer:
 
 validation:
   enabled: true
-  every: 10
-  batch_size: 4
+  every: 5
+  batch_size: 8
+  repeats: 3
+  use_eot: false
+  early_stop_patience: 0
   random_location: false
 
 transfer_eval:

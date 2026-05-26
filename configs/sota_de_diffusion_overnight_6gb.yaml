@@ -1,0 +1,86 @@
+seed: 42
+
+data:
+  images_dir: "./data_dogs"
+  extensions: [".jpg", ".jpeg", ".png", ".webp"]
+
+run:
+  output_root: "./runs"
+  save_every: 10
+  save_debug_every: 0
+
+detector:
+  backend: "ultralytics_yolo"
+  model: "yolo11n.pt"
+  class_id: 16
+  conf_threshold: 0.25
+  imgsz: 640
+  device: "auto"
+
+generator:
+  backend: "sd15_diffusers"
+  device: "auto"
+  patch_size: 128
+  model_mode: "sd15_lcm"
+  sd15_base_model_id: "runwayml/stable-diffusion-v1-5"
+  lcm_lora_id: "latent-consistency/lcm-lora-sdv1-5"
+  sd_turbo_model_id: "stabilityai/sd-turbo"
+  num_inference_steps: 4
+  guidance_scale: 1.0
+  prompt_template: "a high quality photo of a {token}"
+  optimized_token: "texture"
+  single_token_only: true
+
+eot:
+  enabled: true
+  max_rotate_deg: 12.0
+  max_translate: 0.08
+  scale_jitter: 0.10
+  brightness_jitter: 0.10
+  contrast_jitter: 0.20
+  blur_enabled: true
+  noise_std: 0.02
+
+eot3d:
+  enabled: false
+
+objective:
+  # Lower regularization so optimizer prioritizes detector suppression.
+  token_reg_weight: 0.001
+  asr_success_threshold: 0.0
+
+train:
+  # Overnight budget.
+  steps: 3000
+  batch_size: 5
+  # Larger universal set helps avoid early plateau.
+  de_train_size: 40
+  # More stable fitness estimate without increasing peak VRAM.
+  fitness_repeats: 3
+  # Main VRAM safety levers (diffusion + detector chunking).
+  eval_batch_size: 1
+  detector_eval_batch_size: 2
+  patch_scale: 0.22
+  random_location: true
+  placement_mode: "target_box"
+
+optimizer:
+  name: "de"
+  # More diversity for long overnight runs; little impact on peak VRAM due to chunking.
+  population: 28
+  F: 0.5
+  CR: 0.9
+  bounds: [-3.0, 3.0]
+
+validation:
+  enabled: true
+  # Validate less often to reduce spikes and wall-clock time.
+  every: 10
+  batch_size: 10
+  repeats: 2
+  use_eot: true
+  early_stop_patience: 0
+  random_location: true
+
+transfer_eval:
+  enabled: false

@@ -1,4 +1,8 @@
+/runs/**
 .venv/
 __pycache__/
 *.pyc
 runs/
+/venv/**
+/venv/
+/venv

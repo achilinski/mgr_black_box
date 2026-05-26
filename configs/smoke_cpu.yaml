@@ -50,8 +50,10 @@ objective:
 train:
   steps: 1
   batch_size: 1
+  eval_batch_size: 2
   patch_scale: 0.22
   random_location: true
+  placement_mode: "center"
 
 optimizer:
   name: "nes"
@@ -63,6 +65,9 @@ validation:
   enabled: true
   every: 1
   batch_size: 1
+  repeats: 1
+  use_eot: false
+  early_stop_patience: 0
   random_location: false
 
 transfer_eval:

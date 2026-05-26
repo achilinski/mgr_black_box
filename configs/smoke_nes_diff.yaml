@@ -1,0 +1,51 @@
+seed: 42
+data:
+  images_dir: "./data_dogs"
+  extensions: [".jpg"]
+run:
+  output_root: "./runs"
+  save_every: 1
+  save_debug_every: 0
+detector:
+  backend: "ultralytics_yolo"
+  model: "yolo11n.pt"
+  class_id: 16
+  conf_threshold: 0.25
+  imgsz: 640
+  device: "cpu"
+generator:
+  backend: "sd15_diffusers"
+  device: "cpu"
+  patch_size: 128
+  model_mode: "sd_turbo"
+  num_inference_steps: 1
+  guidance_scale: 1.0
+  prompt_template: "a photo of a {token}"
+  optimized_token: "texture"
+eot:
+  enabled: true
+  max_rotate_deg: 12.0
+  max_translate: 0.08
+  scale_jitter: 0.10
+  brightness_jitter: 0.10
+  contrast_jitter: 0.20
+  blur_enabled: true
+  noise_std: 0.02
+eot3d:
+  enabled: false
+objective:
+  token_reg_weight: 0.003
+train:
+  steps: 2
+  batch_size: 2
+  eval_batch_size: 4
+  patch_scale: 0.22
+  random_location: true
+  placement_mode: "target_box"
+optimizer:
+  name: "nes"
+  population: 4
+  sigma: 0.03
+  lr: 0.15
+validation:
+  enabled: false

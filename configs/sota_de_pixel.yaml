@@ -1,0 +1,71 @@
+seed: 42
+
+data:
+  images_dir: "./data_dogs"
+  extensions: [".jpg", ".jpeg", ".png", ".webp"]
+
+run:
+  output_root: "./runs"
+  save_every: 5
+  save_debug_every: 0
+
+detector:
+  backend: "ultralytics_yolo"
+  model: "yolo11n.pt"
+  class_id: 16
+  conf_threshold: 0.25
+  imgsz: 640
+  device: "auto"
+
+generator:
+  backend: "low_res_pixel_patch"
+  device: "auto"
+  patch_size: 128
+  opt_size: 32 # Optimizing 3x32x32 = 3072 dimensions
+
+eot:
+  enabled: true
+  max_rotate_deg: 12.0
+  max_translate: 0.08
+  scale_jitter: 0.10
+  brightness_jitter: 0.10
+  contrast_jitter: 0.20
+  blur_enabled: true
+  noise_std: 0.02
+
+eot3d:
+  enabled: false
+
+objective:
+  token_reg_weight: 0.05 # Used for TV loss
+  asr_success_threshold: 0.0 # ASR = fraction of images with no target-class detection.
+
+train:
+  steps: 1000
+  batch_size: 5
+  de_train_size: 64 # Larger universal set improves transfer/generalization.
+  fitness_repeats: 3 # Average candidate fitness over multiple EoT draws.
+  eval_batch_size: 8
+  detector_eval_batch_size: 16 # Chunk detector scoring to avoid OOM on small GPUs.
+  patch_scale: 0.22
+  random_location: true
+  placement_mode: "target_box"
+
+optimizer:
+  name: "de"
+  population: 32
+  F: 0.5
+  CR: 0.9
+  bounds: [0.0, 1.0] # Pixel values are in [0, 1]
+
+validation:
+  enabled: true
+  every: 5
+  batch_size: 32
+  repeats: 3
+  use_eot: true
+  early_stop_patience: 0
+  random_location: true
+
+transfer_eval:
+  enabled: false

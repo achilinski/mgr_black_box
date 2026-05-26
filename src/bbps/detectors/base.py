@@ -13,3 +13,10 @@ class DetectorAdapter(ABC):
         Objective for attack training is to minimize this score.
         """
         raise NotImplementedError
+
+    @abstractmethod
+    def target_boxes_batch(self, images: torch.Tensor) -> list[tuple[int, int, int, int] | None]:
+        """
+        Return one target-class bbox per image as (x1, y1, x2, y2), or None if no target detected.
+        """
+        raise NotImplementedError

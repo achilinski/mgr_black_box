@@ -194,6 +194,41 @@ class Sd15DiffusersGenerator(GeneratorAdapter):
         patch = self.to_tensor(image).to(self.device)
         return patch.clamp(0.0, 1.0)
 
+    def render_patch_batch(self, params_batch: list[dict[str, torch.Tensor]]) -> torch.Tensor:
+        if not params_batch:
+            return torch.empty((0, 3, self.patch_size, self.patch_size), device=self.device)
+
+        latents = []
+        prompt_embeds = []
+        negative_prompt_embeds = []
+        for params in params_batch:
+            latent = params["latent"].to(self.device).to(self.torch_dtype)
+            token_delta = params["token_delta"].to(self.device).to(self.torch_dtype)
+            pe, ne = self._prompt_embeds(token_delta)
+            latents.append(latent)
+            prompt_embeds.append(pe)
+            negative_prompt_embeds.append(ne)
+
+        latents_batch = torch.cat(latents, dim=0)
+        prompt_embeds_batch = torch.cat(prompt_embeds, dim=0)
+        negative_prompt_embeds_batch = torch.cat(negative_prompt_embeds, dim=0)
+
+        with torch.no_grad():
+            result = self.pipe(
+                prompt_embeds=prompt_embeds_batch,
+                negative_prompt_embeds=negative_prompt_embeds_batch,
+                latents=latents_batch,
+                num_inference_steps=self.num_steps,
+                guidance_scale=self.guidance_scale,
+                output_type="pil",
+            )
+
+        patches = []
+        for image in result.images:
+            resized: Image.Image = image.resize((self.patch_size, self.patch_size))
+            patches.append(self.to_tensor(resized).to(self.device))
+        return torch.stack(patches, dim=0).clamp(0.0, 1.0)
+
     def regularization(self, params: dict[str, torch.Tensor]) -> torch.Tensor:
         token_delta = params["token_delta"]
         return torch.norm(token_delta, p=2)

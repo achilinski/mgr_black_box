@@ -1,0 +1,49 @@
+seed: 42
+data:
+  images_dir: "./data_dogs"
+  extensions: [".jpg"]
+run:
+  output_root: "./runs"
+  save_every: 1
+  save_debug_every: 0
+detector:
+  backend: "ultralytics_yolo"
+  model: "yolo11n.pt"
+  class_id: 16
+  conf_threshold: 0.25
+  imgsz: 640
+  device: "cpu"
+generator:
+  backend: "low_res_pixel_patch"
+  device: "cpu"
+  patch_size: 128
+  opt_size: 16
+eot:
+  enabled: true
+  max_rotate_deg: 12.0
+  max_translate: 0.08
+  scale_jitter: 0.10
+  brightness_jitter: 0.10
+  contrast_jitter: 0.20
+  blur_enabled: true
+  noise_std: 0.02
+eot3d:
+  enabled: false
+objective:
+  token_reg_weight: 0.0
+train:
+  steps: 5
+  batch_size: 2
+  de_train_size: 2
+  eval_batch_size: 4
+  patch_scale: 0.22
+  random_location: true
+  placement_mode: "target_box"
+optimizer:
+  name: "de"
+  population: 4
+  F: 0.5
+  CR: 0.9
+  bounds: [0.0, 1.0]
+validation:
+  enabled: false

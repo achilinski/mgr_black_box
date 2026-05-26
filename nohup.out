@@ -1,0 +1,1001 @@
+[step 0001] objective=0.501196 det=0.501196 token_reg=0.000000
+[step 0002] objective=0.575127 det=0.575127 token_reg=0.000000
+[step 0003] objective=0.593244 det=0.593244 token_reg=0.000000
+[step 0004] objective=0.442095 det=0.442095 token_reg=0.000000
+[step 0005] objective=0.419462 det=0.419462 val_det=0.651067 token_reg=0.000000
+[step 0006] objective=0.533085 det=0.533085 token_reg=0.000000
+[step 0007] objective=0.538095 det=0.538095 token_reg=0.000000
+[step 0008] objective=0.510954 det=0.510954 token_reg=0.000000
+[step 0009] objective=0.225258 det=0.225258 token_reg=0.000000
+[step 0010] objective=0.535869 det=0.535869 val_det=0.648940 token_reg=0.000000
+[step 0011] objective=0.259083 det=0.259083 token_reg=0.000000
+[step 0012] objective=0.446926 det=0.446926 token_reg=0.000000
+[step 0013] objective=0.255644 det=0.255644 token_reg=0.000000
+[step 0014] objective=0.480266 det=0.480266 token_reg=0.000000
+[step 0015] objective=0.331992 det=0.331992 val_det=0.636490 token_reg=0.000000
+[step 0016] objective=0.649950 det=0.649950 token_reg=0.000000
+[step 0017] objective=0.252072 det=0.252072 token_reg=0.000000
+[step 0018] objective=0.487834 det=0.487834 token_reg=0.000000
+[step 0019] objective=0.464045 det=0.464045 token_reg=0.000000
+[step 0020] objective=0.336988 det=0.336988 val_det=0.655311 token_reg=0.000000
+[step 0021] objective=0.775496 det=0.775496 token_reg=0.000000
+[step 0022] objective=0.307375 det=0.307375 token_reg=0.000000
+[step 0023] objective=0.547503 det=0.547503 token_reg=0.000000
+[step 0024] objective=0.524922 det=0.524922 token_reg=0.000000
+[step 0025] objective=0.638228 det=0.638228 val_det=0.628377 token_reg=0.000000
+[step 0026] objective=0.382669 det=0.382669 token_reg=0.000000
+[step 0027] objective=0.465453 det=0.465453 token_reg=0.000000
+[step 0028] objective=0.516351 det=0.516351 token_reg=0.000000
+[step 0029] objective=0.486819 det=0.486819 token_reg=0.000000
+[step 0030] objective=0.658219 det=0.658219 val_det=0.617437 token_reg=0.000000
+[step 0031] objective=0.443251 det=0.443251 token_reg=0.000000
+[step 0032] objective=0.338765 det=0.338765 token_reg=0.000000
+[step 0033] objective=0.324737 det=0.324737 token_reg=0.000000
+[step 0034] objective=0.576711 det=0.576711 token_reg=0.000000
+[step 0035] objective=0.511904 det=0.511904 val_det=0.595894 token_reg=0.000000
+[step 0036] objective=0.515723 det=0.515723 token_reg=0.000000
+[step 0037] objective=0.388895 det=0.388895 token_reg=0.000000
+[step 0038] objective=0.174548 det=0.174548 token_reg=0.000000
+[step 0039] objective=0.416475 det=0.416475 token_reg=0.000000
+[step 0040] objective=0.650302 det=0.650302 val_det=0.614511 token_reg=0.000000
+[step 0041] objective=0.464653 det=0.464653 token_reg=0.000000
+[step 0042] objective=0.386712 det=0.386712 token_reg=0.000000
+[step 0043] objective=0.470360 det=0.470360 token_reg=0.000000
+[step 0044] objective=0.409163 det=0.409163 token_reg=0.000000
+[step 0045] objective=0.329466 det=0.329466 val_det=0.609332 token_reg=0.000000
+[step 0046] objective=0.526719 det=0.526719 token_reg=0.000000
+[step 0047] objective=0.421677 det=0.421677 token_reg=0.000000
+[step 0048] objective=0.494049 det=0.494049 token_reg=0.000000
+[step 0049] objective=0.532731 det=0.532731 token_reg=0.000000
+[step 0050] objective=0.450191 det=0.450191 val_det=0.628453 token_reg=0.000000
+[step 0051] objective=0.556965 det=0.556965 token_reg=0.000000
+[step 0052] objective=0.483965 det=0.483965 token_reg=0.000000
+[step 0053] objective=0.433492 det=0.433492 token_reg=0.000000
+[step 0054] objective=0.438064 det=0.438064 token_reg=0.000000
+[step 0055] objective=0.522475 det=0.522475 val_det=0.610119 token_reg=0.000000
+[step 0056] objective=0.689610 det=0.689610 token_reg=0.000000
+[step 0057] objective=0.443522 det=0.443522 token_reg=0.000000
+[step 0058] objective=0.357895 det=0.357895 token_reg=0.000000
+[step 0059] objective=0.572574 det=0.572574 token_reg=0.000000
+[step 0060] objective=0.537875 det=0.537875 val_det=0.625251 token_reg=0.000000
+[step 0061] objective=0.696165 det=0.696165 token_reg=0.000000
+[step 0062] objective=0.539661 det=0.539661 token_reg=0.000000
+[step 0063] objective=0.518217 det=0.518217 token_reg=0.000000
+[step 0064] objective=0.560357 det=0.560357 token_reg=0.000000
+[step 0065] objective=0.162237 det=0.162237 val_det=0.600150 token_reg=0.000000
+[step 0066] objective=0.442047 det=0.442047 token_reg=0.000000
+[step 0067] objective=0.576290 det=0.576290 token_reg=0.000000
+[step 0068] objective=0.490153 det=0.490153 token_reg=0.000000
+[step 0069] objective=0.414657 det=0.414657 token_reg=0.000000
+[step 0070] objective=0.253188 det=0.253188 val_det=0.586895 token_reg=0.000000
+[step 0071] objective=0.448845 det=0.448845 token_reg=0.000000
+[step 0072] objective=0.526710 det=0.526710 token_reg=0.000000
+[step 0073] objective=0.250397 det=0.250397 token_reg=0.000000
+[step 0074] objective=0.579110 det=0.579110 token_reg=0.000000
+[step 0075] objective=0.355657 det=0.355657 val_det=0.613742 token_reg=0.000000
+[step 0076] objective=0.362239 det=0.362239 token_reg=0.000000
+[step 0077] objective=0.455474 det=0.455474 token_reg=0.000000
+[step 0078] objective=0.518786 det=0.518786 token_reg=0.000000
+[step 0079] objective=0.437493 det=0.437493 token_reg=0.000000
+[step 0080] objective=0.175931 det=0.175931 val_det=0.616880 token_reg=0.000000
+[step 0081] objective=0.358516 det=0.358516 token_reg=0.000000
+[step 0082] objective=0.384512 det=0.384512 token_reg=0.000000
+[step 0083] objective=0.394881 det=0.394881 token_reg=0.000000
+[step 0084] objective=0.482146 det=0.482146 token_reg=0.000000
+[step 0085] objective=0.453208 det=0.453208 val_det=0.620630 token_reg=0.000000
+[step 0086] objective=0.544216 det=0.544216 token_reg=0.000000
+[step 0087] objective=0.526956 det=0.526956 token_reg=0.000000
+[step 0088] objective=0.595595 det=0.595595 token_reg=0.000000
+[step 0089] objective=0.572358 det=0.572358 token_reg=0.000000
+[step 0090] objective=0.649329 det=0.649329 val_det=0.623947 token_reg=0.000000
+[step 0091] objective=0.403229 det=0.403229 token_reg=0.000000
+[step 0092] objective=0.369584 det=0.369584 token_reg=0.000000
+[step 0093] objective=0.313404 det=0.313404 token_reg=0.000000
+[step 0094] objective=0.607408 det=0.607408 token_reg=0.000000
+[step 0095] objective=0.170671 det=0.170671 val_det=0.643541 token_reg=0.000000
+[step 0096] objective=0.437014 det=0.437014 token_reg=0.000000
+[step 0097] objective=0.557192 det=0.557192 token_reg=0.000000
+[step 0098] objective=0.633129 det=0.633129 token_reg=0.000000
+[step 0099] objective=0.361468 det=0.361468 token_reg=0.000000
+[step 0100] objective=0.537185 det=0.537185 val_det=0.643606 token_reg=0.000000
+[step 0101] objective=0.193459 det=0.193459 token_reg=0.000000
+[step 0102] objective=0.520319 det=0.520319 token_reg=0.000000
+[step 0103] objective=0.501062 det=0.501062 token_reg=0.000000
+[step 0104] objective=0.542736 det=0.542736 token_reg=0.000000
+[step 0105] objective=0.418855 det=0.418855 val_det=0.620264 token_reg=0.000000
+[step 0106] objective=0.527749 det=0.527749 token_reg=0.000000
+[step 0107] objective=0.522861 det=0.522861 token_reg=0.000000
+[step 0108] objective=0.372406 det=0.372406 token_reg=0.000000
+[step 0109] objective=0.345259 det=0.345259 token_reg=0.000000
+[step 0110] objective=0.327523 det=0.327523 val_det=0.620858 token_reg=0.000000
+[step 0111] objective=0.532811 det=0.532811 token_reg=0.000000
+[step 0112] objective=0.265857 det=0.265857 token_reg=0.000000
+[step 0113] objective=0.455005 det=0.455005 token_reg=0.000000
+[step 0114] objective=0.564021 det=0.564021 token_reg=0.000000
+[step 0115] objective=0.505094 det=0.505094 val_det=0.619902 token_reg=0.000000
+[step 0116] objective=0.680467 det=0.680467 token_reg=0.000000
+[step 0117] objective=0.679270 det=0.679270 token_reg=0.000000
+[step 0118] objective=0.487163 det=0.487163 token_reg=0.000000
+[step 0119] objective=0.403366 det=0.403366 token_reg=0.000000
+[step 0120] objective=0.417487 det=0.417487 val_det=0.603322 token_reg=0.000000
+[step 0121] objective=0.382602 det=0.382602 token_reg=0.000000
+[step 0122] objective=0.471613 det=0.471613 token_reg=0.000000
+[step 0123] objective=0.506910 det=0.506910 token_reg=0.000000
+[step 0124] objective=0.568059 det=0.568059 token_reg=0.000000
+[step 0125] objective=0.303166 det=0.303166 val_det=0.610376 token_reg=0.000000
+[step 0126] objective=0.497254 det=0.497254 token_reg=0.000000
+[step 0127] objective=0.407080 det=0.407080 token_reg=0.000000
+[step 0128] objective=0.658632 det=0.658632 token_reg=0.000000
+[step 0129] objective=0.454507 det=0.454507 token_reg=0.000000
+[step 0130] objective=0.378366 det=0.378366 val_det=0.625964 token_reg=0.000000
+[step 0131] objective=0.264258 det=0.264258 token_reg=0.000000
+[step 0132] objective=0.331991 det=0.331991 token_reg=0.000000
+[step 0133] objective=0.516870 det=0.516870 token_reg=0.000000
+[step 0134] objective=0.474335 det=0.474335 token_reg=0.000000
+[step 0135] objective=0.384334 det=0.384334 val_det=0.619421 token_reg=0.000000
+[step 0136] objective=0.453868 det=0.453868 token_reg=0.000000
+[step 0137] objective=0.678004 det=0.678004 token_reg=0.000000
+[step 0138] objective=0.398043 det=0.398043 token_reg=0.000000
+[step 0139] objective=0.420797 det=0.420797 token_reg=0.000000
+[step 0140] objective=0.330465 det=0.330465 val_det=0.611687 token_reg=0.000000
+[step 0141] objective=0.594186 det=0.594186 token_reg=0.000000
+[step 0142] objective=0.482131 det=0.482131 token_reg=0.000000
+[step 0143] objective=0.484146 det=0.484146 token_reg=0.000000
+[step 0144] objective=0.167057 det=0.167057 token_reg=0.000000
+[step 0145] objective=0.472646 det=0.472646 val_det=0.601741 token_reg=0.000000
+[step 0146] objective=0.493298 det=0.493298 token_reg=0.000000
+[step 0147] objective=0.638572 det=0.638572 token_reg=0.000000
+[step 0148] objective=0.415028 det=0.415028 token_reg=0.000000
+[step 0149] objective=0.366423 det=0.366423 token_reg=0.000000
+[step 0150] objective=0.451645 det=0.451645 val_det=0.613071 token_reg=0.000000
+[step 0151] objective=0.563395 det=0.563395 token_reg=0.000000
+[step 0152] objective=0.519803 det=0.519803 token_reg=0.000000
+[step 0153] objective=0.381804 det=0.381804 token_reg=0.000000
+[step 0154] objective=0.313756 det=0.313756 token_reg=0.000000
+[step 0155] objective=0.263076 det=0.263076 val_det=0.615666 token_reg=0.000000
+[step 0156] objective=0.578892 det=0.578892 token_reg=0.000000
+[step 0157] objective=0.330883 det=0.330883 token_reg=0.000000
+[step 0158] objective=0.473108 det=0.473108 token_reg=0.000000
+[step 0159] objective=0.635993 det=0.635993 token_reg=0.000000
+[step 0160] objective=0.525557 det=0.525557 val_det=0.607618 token_reg=0.000000
+[step 0161] objective=0.404342 det=0.404342 token_reg=0.000000
+[step 0162] objective=0.440681 det=0.440681 token_reg=0.000000
+[step 0163] objective=0.430683 det=0.430683 token_reg=0.000000
+[step 0164] objective=0.420693 det=0.420693 token_reg=0.000000
+[step 0165] objective=0.552749 det=0.552749 val_det=0.600550 token_reg=0.000000
+[step 0166] objective=0.478142 det=0.478142 token_reg=0.000000
+[step 0167] objective=0.379952 det=0.379952 token_reg=0.000000
+[step 0168] objective=0.429183 det=0.429183 token_reg=0.000000
+[step 0169] objective=0.520722 det=0.520722 token_reg=0.000000
+[step 0170] objective=0.379395 det=0.379395 val_det=0.604347 token_reg=0.000000
+[step 0171] objective=0.466839 det=0.466839 token_reg=0.000000
+[step 0172] objective=0.389472 det=0.389472 token_reg=0.000000
+[step 0173] objective=0.604212 det=0.604212 token_reg=0.000000
+[step 0174] objective=0.235962 det=0.235962 token_reg=0.000000
+[step 0175] objective=0.402649 det=0.402649 val_det=0.617923 token_reg=0.000000
+[step 0176] objective=0.512002 det=0.512002 token_reg=0.000000
+[step 0177] objective=0.574120 det=0.574120 token_reg=0.000000
+[step 0178] objective=0.551299 det=0.551299 token_reg=0.000000
+[step 0179] objective=0.416830 det=0.416830 token_reg=0.000000
+[step 0180] objective=0.392103 det=0.392103 val_det=0.628665 token_reg=0.000000
+[step 0181] objective=0.301559 det=0.301559 token_reg=0.000000
+[step 0182] objective=0.502047 det=0.502047 token_reg=0.000000
+[step 0183] objective=0.581588 det=0.581588 token_reg=0.000000
+[step 0184] objective=0.526983 det=0.526983 token_reg=0.000000
+[step 0185] objective=0.443267 det=0.443267 val_det=0.629732 token_reg=0.000000
+[step 0186] objective=0.624226 det=0.624226 token_reg=0.000000
+[step 0187] objective=0.518044 det=0.518044 token_reg=0.000000
+[step 0188] objective=0.583278 det=0.583278 token_reg=0.000000
+[step 0189] objective=0.633182 det=0.633182 token_reg=0.000000
+[step 0190] objective=0.384617 det=0.384617 val_det=0.596940 token_reg=0.000000
+[step 0191] objective=0.208364 det=0.208364 token_reg=0.000000
+[step 0192] objective=0.580199 det=0.580199 token_reg=0.000000
+[step 0193] objective=0.453352 det=0.453352 token_reg=0.000000
+[step 0194] objective=0.391561 det=0.391561 token_reg=0.000000
+[step 0195] objective=0.590485 det=0.590485 val_det=0.617760 token_reg=0.000000
+[step 0196] objective=0.430763 det=0.430763 token_reg=0.000000
+[step 0197] objective=0.659097 det=0.659097 token_reg=0.000000
+[step 0198] objective=0.424109 det=0.424109 token_reg=0.000000
+[step 0199] objective=0.505535 det=0.505535 token_reg=0.000000
+[step 0200] objective=0.671766 det=0.671766 val_det=0.637813 token_reg=0.000000
+[step 0201] objective=0.518121 det=0.518121 token_reg=0.000000
+[step 0202] objective=0.502415 det=0.502415 token_reg=0.000000
+[step 0203] objective=0.291322 det=0.291322 token_reg=0.000000
+[step 0204] objective=0.447017 det=0.447017 token_reg=0.000000
+[step 0205] objective=0.481005 det=0.481005 val_det=0.637578 token_reg=0.000000
+[step 0206] objective=0.462874 det=0.462874 token_reg=0.000000
+[step 0207] objective=0.282183 det=0.282183 token_reg=0.000000
+[step 0208] objective=0.540959 det=0.540959 token_reg=0.000000
+[step 0209] objective=0.255733 det=0.255733 token_reg=0.000000
+[step 0210] objective=0.492186 det=0.492186 val_det=0.634310 token_reg=0.000000
+[step 0211] objective=0.230065 det=0.230065 token_reg=0.000000
+[step 0212] objective=0.656695 det=0.656695 token_reg=0.000000
+[step 0213] objective=0.428981 det=0.428981 token_reg=0.000000
+[step 0214] objective=0.488475 det=0.488475 token_reg=0.000000
+[step 0215] objective=0.634194 det=0.634194 val_det=0.633172 token_reg=0.000000
+[step 0216] objective=0.657109 det=0.657109 token_reg=0.000000
+[step 0217] objective=0.362477 det=0.362477 token_reg=0.000000
+[step 0218] objective=0.465194 det=0.465194 token_reg=0.000000
+[step 0219] objective=0.454984 det=0.454984 token_reg=0.000000
+[step 0220] objective=0.516297 det=0.516297 val_det=0.640993 token_reg=0.000000
+[step 0221] objective=0.564020 det=0.564020 token_reg=0.000000
+[step 0222] objective=0.417218 det=0.417218 token_reg=0.000000
+[step 0223] objective=0.488803 det=0.488803 token_reg=0.000000
+[step 0224] objective=0.622918 det=0.622918 token_reg=0.000000
+[step 0225] objective=0.620031 det=0.620031 val_det=0.633937 token_reg=0.000000
+[step 0226] objective=0.708471 det=0.708471 token_reg=0.000000
+[step 0227] objective=0.439508 det=0.439508 token_reg=0.000000
+[step 0228] objective=0.489559 det=0.489559 token_reg=0.000000
+[step 0229] objective=0.520493 det=0.520493 token_reg=0.000000
+[step 0230] objective=0.354761 det=0.354761 val_det=0.630809 token_reg=0.000000
+[step 0231] objective=0.449208 det=0.449208 token_reg=0.000000
+[step 0232] objective=0.427204 det=0.427204 token_reg=0.000000
+[step 0233] objective=0.578925 det=0.578925 token_reg=0.000000
+[step 0234] objective=0.611150 det=0.611150 token_reg=0.000000
+[step 0235] objective=0.358504 det=0.358504 val_det=0.633668 token_reg=0.000000
+[step 0236] objective=0.373131 det=0.373131 token_reg=0.000000
+[step 0237] objective=0.327816 det=0.327816 token_reg=0.000000
+[step 0238] objective=0.594382 det=0.594382 token_reg=0.000000
+[step 0239] objective=0.481656 det=0.481656 token_reg=0.000000
+[step 0240] objective=0.283364 det=0.283364 val_det=0.629066 token_reg=0.000000
+[step 0241] objective=0.374487 det=0.374487 token_reg=0.000000
+[step 0242] objective=0.609579 det=0.609579 token_reg=0.000000
+[step 0243] objective=0.235270 det=0.235270 token_reg=0.000000
+[step 0244] objective=0.518800 det=0.518800 token_reg=0.000000
+[step 0245] objective=0.431788 det=0.431788 val_det=0.629544 token_reg=0.000000
+[step 0246] objective=0.698342 det=0.698342 token_reg=0.000000
+[step 0247] objective=0.461988 det=0.461988 token_reg=0.000000
+[step 0248] objective=0.619371 det=0.619371 token_reg=0.000000
+[step 0249] objective=0.538404 det=0.538404 token_reg=0.000000
+[step 0250] objective=0.505670 det=0.505670 val_det=0.628903 token_reg=0.000000
+[step 0251] objective=0.468809 det=0.468809 token_reg=0.000000
+[step 0252] objective=0.337054 det=0.337054 token_reg=0.000000
+[step 0253] objective=0.610301 det=0.610301 token_reg=0.000000
+[step 0254] objective=0.331775 det=0.331775 token_reg=0.000000
+[step 0255] objective=0.255878 det=0.255878 val_det=0.639184 token_reg=0.000000
+[step 0256] objective=0.564231 det=0.564231 token_reg=0.000000
+[step 0257] objective=0.405601 det=0.405601 token_reg=0.000000
+[step 0258] objective=0.259296 det=0.259296 token_reg=0.000000
+[step 0259] objective=0.385346 det=0.385346 token_reg=0.000000
+[step 0260] objective=0.592388 det=0.592388 val_det=0.639665 token_reg=0.000000
+[step 0261] objective=0.337155 det=0.337155 token_reg=0.000000
+[step 0262] objective=0.692552 det=0.692552 token_reg=0.000000
+[step 0263] objective=0.373865 det=0.373865 token_reg=0.000000
+[step 0264] objective=0.334365 det=0.334365 token_reg=0.000000
+[step 0265] objective=0.277853 det=0.277853 val_det=0.633197 token_reg=0.000000
+[step 0266] objective=0.612323 det=0.612323 token_reg=0.000000
+[step 0267] objective=0.529095 det=0.529095 token_reg=0.000000
+[step 0268] objective=0.480555 det=0.480555 token_reg=0.000000
+[step 0269] objective=0.575987 det=0.575987 token_reg=0.000000
+[step 0270] objective=0.426191 det=0.426191 val_det=0.616645 token_reg=0.000000
+[step 0271] objective=0.553772 det=0.553772 token_reg=0.000000
+[step 0272] objective=0.512394 det=0.512394 token_reg=0.000000
+[step 0273] objective=0.654848 det=0.654848 token_reg=0.000000
+[step 0274] objective=0.410284 det=0.410284 token_reg=0.000000
+[step 0275] objective=0.447854 det=0.447854 val_det=0.638777 token_reg=0.000000
+[step 0276] objective=0.376255 det=0.376255 token_reg=0.000000
+[step 0277] objective=0.620938 det=0.620938 token_reg=0.000000
+[step 0278] objective=0.415012 det=0.415012 token_reg=0.000000
+[step 0279] objective=0.589008 det=0.589008 token_reg=0.000000
+[step 0280] objective=0.325013 det=0.325013 val_det=0.633174 token_reg=0.000000
+[step 0281] objective=0.427426 det=0.427426 token_reg=0.000000
+[step 0282] objective=0.551749 det=0.551749 token_reg=0.000000
+[step 0283] objective=0.598734 det=0.598734 token_reg=0.000000
+[step 0284] objective=0.468941 det=0.468941 token_reg=0.000000
+[step 0285] objective=0.531814 det=0.531814 val_det=0.623357 token_reg=0.000000
+[step 0286] objective=0.482367 det=0.482367 token_reg=0.000000
+[step 0287] objective=0.636653 det=0.636653 token_reg=0.000000
+[step 0288] objective=0.531949 det=0.531949 token_reg=0.000000
+[step 0289] objective=0.307023 det=0.307023 token_reg=0.000000
+[step 0290] objective=0.699375 det=0.699375 val_det=0.615649 token_reg=0.000000
+[step 0291] objective=0.634458 det=0.634458 token_reg=0.000000
+[step 0292] objective=0.726605 det=0.726605 token_reg=0.000000
+[step 0293] objective=0.351605 det=0.351605 token_reg=0.000000
+[step 0294] objective=0.409972 det=0.409972 token_reg=0.000000
+[step 0295] objective=0.468117 det=0.468117 val_det=0.606208 token_reg=0.000000
+[step 0296] objective=0.393568 det=0.393568 token_reg=0.000000
+[step 0297] objective=0.206668 det=0.206668 token_reg=0.000000
+[step 0298] objective=0.525344 det=0.525344 token_reg=0.000000
+[step 0299] objective=0.564444 det=0.564444 token_reg=0.000000
+[step 0300] objective=0.468121 det=0.468121 val_det=0.612675 token_reg=0.000000
+[step 0301] objective=0.408005 det=0.408005 token_reg=0.000000
+[step 0302] objective=0.643672 det=0.643672 token_reg=0.000000
+[step 0303] objective=0.377047 det=0.377047 token_reg=0.000000
+[step 0304] objective=0.316206 det=0.316206 token_reg=0.000000
+[step 0305] objective=0.477947 det=0.477947 val_det=0.616971 token_reg=0.000000
+[step 0306] objective=0.640318 det=0.640318 token_reg=0.000000
+[step 0307] objective=0.505237 det=0.505237 token_reg=0.000000
+[step 0308] objective=0.529314 det=0.529314 token_reg=0.000000
+[step 0309] objective=0.372654 det=0.372654 token_reg=0.000000
+[step 0310] objective=0.696798 det=0.696798 val_det=0.611372 token_reg=0.000000
+[step 0311] objective=0.398594 det=0.398594 token_reg=0.000000
+[step 0312] objective=0.485486 det=0.485486 token_reg=0.000000
+[step 0313] objective=0.591121 det=0.591121 token_reg=0.000000
+[step 0314] objective=0.470606 det=0.470606 token_reg=0.000000
+[step 0315] objective=0.450819 det=0.450819 val_det=0.618317 token_reg=0.000000
+[step 0316] objective=0.517433 det=0.517433 token_reg=0.000000
+[step 0317] objective=0.288603 det=0.288603 token_reg=0.000000
+[step 0318] objective=0.416625 det=0.416625 token_reg=0.000000
+[step 0319] objective=0.582847 det=0.582847 token_reg=0.000000
+[step 0320] objective=0.362519 det=0.362519 val_det=0.623467 token_reg=0.000000
+[step 0321] objective=0.362313 det=0.362313 token_reg=0.000000
+[step 0322] objective=0.493229 det=0.493229 token_reg=0.000000
+[step 0323] objective=0.145212 det=0.145212 token_reg=0.000000
+[step 0324] objective=0.482752 det=0.482752 token_reg=0.000000
+[step 0325] objective=0.438274 det=0.438274 val_det=0.617297 token_reg=0.000000
+[step 0326] objective=0.401379 det=0.401379 token_reg=0.000000
+[step 0327] objective=0.226603 det=0.226603 token_reg=0.000000
+[step 0328] objective=0.450132 det=0.450132 token_reg=0.000000
+[step 0329] objective=0.350674 det=0.350674 token_reg=0.000000
+[step 0330] objective=0.613005 det=0.613005 val_det=0.598354 token_reg=0.000000
+[step 0331] objective=0.482679 det=0.482679 token_reg=0.000000
+[step 0332] objective=0.343876 det=0.343876 token_reg=0.000000
+[step 0333] objective=0.492375 det=0.492375 token_reg=0.000000
+[step 0334] objective=0.527683 det=0.527683 token_reg=0.000000
+[step 0335] objective=0.559721 det=0.559721 val_det=0.601754 token_reg=0.000000
+[step 0336] objective=0.308894 det=0.308894 token_reg=0.000000
+[step 0337] objective=0.283844 det=0.283844 token_reg=0.000000
+[step 0338] objective=0.328165 det=0.328165 token_reg=0.000000
+[step 0339] objective=0.605829 det=0.605829 token_reg=0.000000
+[step 0340] objective=0.397267 det=0.397267 val_det=0.616954 token_reg=0.000000
+[step 0341] objective=0.451702 det=0.451702 token_reg=0.000000
+[step 0342] objective=0.525257 det=0.525257 token_reg=0.000000
+[step 0343] objective=0.316301 det=0.316301 token_reg=0.000000
+[step 0344] objective=0.377631 det=0.377631 token_reg=0.000000
+[step 0345] objective=0.385038 det=0.385038 val_det=0.604058 token_reg=0.000000
+[step 0346] objective=0.480244 det=0.480244 token_reg=0.000000
+[step 0347] objective=0.396335 det=0.396335 token_reg=0.000000
+[step 0348] objective=0.577394 det=0.577394 token_reg=0.000000
+[step 0349] objective=0.312244 det=0.312244 token_reg=0.000000
+[step 0350] objective=0.494871 det=0.494871 val_det=0.606399 token_reg=0.000000
+[step 0351] objective=0.573796 det=0.573796 token_reg=0.000000
+[step 0352] objective=0.448947 det=0.448947 token_reg=0.000000
+[step 0353] objective=0.607727 det=0.607727 token_reg=0.000000
+[step 0354] objective=0.533053 det=0.533053 token_reg=0.000000
+[step 0355] objective=0.440572 det=0.440572 val_det=0.626243 token_reg=0.000000
+[step 0356] objective=0.472846 det=0.472846 token_reg=0.000000
+[step 0357] objective=0.145871 det=0.145871 token_reg=0.000000
+[step 0358] objective=0.525453 det=0.525453 token_reg=0.000000
+[step 0359] objective=0.572150 det=0.572150 token_reg=0.000000
+[step 0360] objective=0.454439 det=0.454439 val_det=0.617703 token_reg=0.000000
+[step 0361] objective=0.438466 det=0.438466 token_reg=0.000000
+[step 0362] objective=0.356405 det=0.356405 token_reg=0.000000
+[step 0363] objective=0.529044 det=0.529044 token_reg=0.000000
+[step 0364] objective=0.498631 det=0.498631 token_reg=0.000000
+[step 0365] objective=0.498412 det=0.498412 val_det=0.610090 token_reg=0.000000
+[step 0366] objective=0.511901 det=0.511901 token_reg=0.000000
+[step 0367] objective=0.450897 det=0.450897 token_reg=0.000000
+[step 0368] objective=0.487917 det=0.487917 token_reg=0.000000
+[step 0369] objective=0.462608 det=0.462608 token_reg=0.000000
+[step 0370] objective=0.394206 det=0.394206 val_det=0.630494 token_reg=0.000000
+[step 0371] objective=0.620015 det=0.620015 token_reg=0.000000
+[step 0372] objective=0.592364 det=0.592364 token_reg=0.000000
+[step 0373] objective=0.423845 det=0.423845 token_reg=0.000000
+[step 0374] objective=0.560192 det=0.560192 token_reg=0.000000
+[step 0375] objective=0.449707 det=0.449707 val_det=0.620426 token_reg=0.000000
+[step 0376] objective=0.591378 det=0.591378 token_reg=0.000000
+[step 0377] objective=0.366793 det=0.366793 token_reg=0.000000
+[step 0378] objective=0.482452 det=0.482452 token_reg=0.000000
+[step 0379] objective=0.227015 det=0.227015 token_reg=0.000000
+[step 0380] objective=0.474638 det=0.474638 val_det=0.594262 token_reg=0.000000
+[step 0381] objective=0.566351 det=0.566351 token_reg=0.000000
+[step 0382] objective=0.373915 det=0.373915 token_reg=0.000000
+[step 0383] objective=0.493341 det=0.493341 token_reg=0.000000
+[step 0384] objective=0.474493 det=0.474493 token_reg=0.000000
+[step 0385] objective=0.436381 det=0.436381 val_det=0.609265 token_reg=0.000000
+[step 0386] objective=0.409559 det=0.409559 token_reg=0.000000
+[step 0387] objective=0.404269 det=0.404269 token_reg=0.000000
+[step 0388] objective=0.390323 det=0.390323 token_reg=0.000000
+[step 0389] objective=0.411172 det=0.411172 token_reg=0.000000
+[step 0390] objective=0.499065 det=0.499065 val_det=0.609443 token_reg=0.000000
+[step 0391] objective=0.264382 det=0.264382 token_reg=0.000000
+[step 0392] objective=0.533624 det=0.533624 token_reg=0.000000
+[step 0393] objective=0.680555 det=0.680555 token_reg=0.000000
+[step 0394] objective=0.528276 det=0.528276 token_reg=0.000000
+[step 0395] objective=0.578178 det=0.578178 val_det=0.614167 token_reg=0.000000
+[step 0396] objective=0.576972 det=0.576972 token_reg=0.000000
+[step 0397] objective=0.498048 det=0.498048 token_reg=0.000000
+[step 0398] objective=0.398037 det=0.398037 token_reg=0.000000
+[step 0399] objective=0.703874 det=0.703874 token_reg=0.000000
+[step 0400] objective=0.407988 det=0.407988 val_det=0.617979 token_reg=0.000000
+[step 0401] objective=0.414727 det=0.414727 token_reg=0.000000
+[step 0402] objective=0.513590 det=0.513590 token_reg=0.000000
+[step 0403] objective=0.480134 det=0.480134 token_reg=0.000000
+[step 0404] objective=0.198224 det=0.198224 token_reg=0.000000
+[step 0405] objective=0.460937 det=0.460937 val_det=0.619679 token_reg=0.000000
+[step 0406] objective=0.483664 det=0.483664 token_reg=0.000000
+[step 0407] objective=0.311788 det=0.311788 token_reg=0.000000
+[step 0408] objective=0.555199 det=0.555199 token_reg=0.000000
+[step 0409] objective=0.251375 det=0.251375 token_reg=0.000000
+[step 0410] objective=0.599898 det=0.599898 val_det=0.623087 token_reg=0.000000
+[step 0411] objective=0.691521 det=0.691521 token_reg=0.000000
+[step 0412] objective=0.368904 det=0.368904 token_reg=0.000000
+[step 0413] objective=0.300776 det=0.300776 token_reg=0.000000
+[step 0414] objective=0.456165 det=0.456165 token_reg=0.000000
+[step 0415] objective=0.475789 det=0.475789 val_det=0.619270 token_reg=0.000000
+[step 0416] objective=0.358591 det=0.358591 token_reg=0.000000
+[step 0417] objective=0.441953 det=0.441953 token_reg=0.000000
+[step 0418] objective=0.397702 det=0.397702 token_reg=0.000000
+[step 0419] objective=0.569913 det=0.569913 token_reg=0.000000
+[step 0420] objective=0.531113 det=0.531113 val_det=0.621032 token_reg=0.000000
+[step 0421] objective=0.505841 det=0.505841 token_reg=0.000000
+[step 0422] objective=0.261422 det=0.261422 token_reg=0.000000
+[step 0423] objective=0.509928 det=0.509928 token_reg=0.000000
+[step 0424] objective=0.514802 det=0.514802 token_reg=0.000000
+[step 0425] objective=0.459983 det=0.459983 val_det=0.620444 token_reg=0.000000
+[step 0426] objective=0.437744 det=0.437744 token_reg=0.000000
+[step 0427] objective=0.372318 det=0.372318 token_reg=0.000000
+[step 0428] objective=0.678229 det=0.678229 token_reg=0.000000
+[step 0429] objective=0.358853 det=0.358853 token_reg=0.000000
+[step 0430] objective=0.373866 det=0.373866 val_det=0.623978 token_reg=0.000000
+[step 0431] objective=0.406412 det=0.406412 token_reg=0.000000
+[step 0432] objective=0.486021 det=0.486021 token_reg=0.000000
+[step 0433] objective=0.608371 det=0.608371 token_reg=0.000000
+[step 0434] objective=0.581146 det=0.581146 token_reg=0.000000
+[step 0435] objective=0.535812 det=0.535812 val_det=0.625449 token_reg=0.000000
+[step 0436] objective=0.599859 det=0.599859 token_reg=0.000000
+[step 0437] objective=0.500700 det=0.500700 token_reg=0.000000
+[step 0438] objective=0.466242 det=0.466242 token_reg=0.000000
+[step 0439] objective=0.493178 det=0.493178 token_reg=0.000000
+[step 0440] objective=0.480842 det=0.480842 val_det=0.615257 token_reg=0.000000
+[step 0441] objective=0.379703 det=0.379703 token_reg=0.000000
+[step 0442] objective=0.393216 det=0.393216 token_reg=0.000000
+[step 0443] objective=0.388424 det=0.388424 token_reg=0.000000
+[step 0444] objective=0.534685 det=0.534685 token_reg=0.000000
+[step 0445] objective=0.632329 det=0.632329 val_det=0.611235 token_reg=0.000000
+[step 0446] objective=0.605014 det=0.605014 token_reg=0.000000
+[step 0447] objective=0.436687 det=0.436687 token_reg=0.000000
+[step 0448] objective=0.478796 det=0.478796 token_reg=0.000000
+[step 0449] objective=0.562018 det=0.562018 token_reg=0.000000
+[step 0450] objective=0.609704 det=0.609704 val_det=0.616305 token_reg=0.000000
+[step 0451] objective=0.539492 det=0.539492 token_reg=0.000000
+[step 0452] objective=0.584183 det=0.584183 token_reg=0.000000
+[step 0453] objective=0.448046 det=0.448046 token_reg=0.000000
+[step 0454] objective=0.404370 det=0.404370 token_reg=0.000000
+[step 0455] objective=0.457209 det=0.457209 val_det=0.620673 token_reg=0.000000
+[step 0456] objective=0.609824 det=0.609824 token_reg=0.000000
+[step 0457] objective=0.553939 det=0.553939 token_reg=0.000000
+[step 0458] objective=0.368098 det=0.368098 token_reg=0.000000
+[step 0459] objective=0.205156 det=0.205156 token_reg=0.000000
+[step 0460] objective=0.614644 det=0.614644 val_det=0.629979 token_reg=0.000000
+[step 0461] objective=0.214300 det=0.214300 token_reg=0.000000
+[step 0462] objective=0.530487 det=0.530487 token_reg=0.000000
+[step 0463] objective=0.539916 det=0.539916 token_reg=0.000000
+[step 0464] objective=0.312829 det=0.312829 token_reg=0.000000
+[step 0465] objective=0.453091 det=0.453091 val_det=0.626489 token_reg=0.000000
+[step 0466] objective=0.587514 det=0.587514 token_reg=0.000000
+[step 0467] objective=0.374438 det=0.374438 token_reg=0.000000
+[step 0468] objective=0.493791 det=0.493791 token_reg=0.000000
+[step 0469] objective=0.522575 det=0.522575 token_reg=0.000000
+[step 0470] objective=0.515037 det=0.515037 val_det=0.622424 token_reg=0.000000
+[step 0471] objective=0.301332 det=0.301332 token_reg=0.000000
+[step 0472] objective=0.481107 det=0.481107 token_reg=0.000000
+[step 0473] objective=0.569969 det=0.569969 token_reg=0.000000
+[step 0474] objective=0.420856 det=0.420856 token_reg=0.000000
+[step 0475] objective=0.594850 det=0.594850 val_det=0.617320 token_reg=0.000000
+[step 0476] objective=0.634991 det=0.634991 token_reg=0.000000
+[step 0477] objective=0.237503 det=0.237503 token_reg=0.000000
+[step 0478] objective=0.635977 det=0.635977 token_reg=0.000000
+[step 0479] objective=0.207683 det=0.207683 token_reg=0.000000
+[step 0480] objective=0.389418 det=0.389418 val_det=0.627120 token_reg=0.000000
+[step 0481] objective=0.180012 det=0.180012 token_reg=0.000000
+[step 0482] objective=0.534670 det=0.534670 token_reg=0.000000
+[step 0483] objective=0.394781 det=0.394781 token_reg=0.000000
+[step 0484] objective=0.393378 det=0.393378 token_reg=0.000000
+[step 0485] objective=0.565695 det=0.565695 val_det=0.627638 token_reg=0.000000
+[step 0486] objective=0.449404 det=0.449404 token_reg=0.000000
+[step 0487] objective=0.504583 det=0.504583 token_reg=0.000000
+[step 0488] objective=0.625959 det=0.625959 token_reg=0.000000
+[step 0489] objective=0.461872 det=0.461872 token_reg=0.000000
+[step 0490] objective=0.622128 det=0.622128 val_det=0.619184 token_reg=0.000000
+[step 0491] objective=0.362886 det=0.362886 token_reg=0.000000
+[step 0492] objective=0.485102 det=0.485102 token_reg=0.000000
+[step 0493] objective=0.397222 det=0.397222 token_reg=0.000000
+[step 0494] objective=0.606570 det=0.606570 token_reg=0.000000
+[step 0495] objective=0.244715 det=0.244715 val_det=0.615093 token_reg=0.000000
+[step 0496] objective=0.450320 det=0.450320 token_reg=0.000000
+[step 0497] objective=0.461294 det=0.461294 token_reg=0.000000
+[step 0498] objective=0.364784 det=0.364784 token_reg=0.000000
+[step 0499] objective=0.503250 det=0.503250 token_reg=0.000000
+[step 0500] objective=0.482985 det=0.482985 val_det=0.603403 token_reg=0.000000
+[step 0501] objective=0.497415 det=0.497415 token_reg=0.000000
+[step 0502] objective=0.288507 det=0.288507 token_reg=0.000000
+[step 0503] objective=0.382369 det=0.382369 token_reg=0.000000
+[step 0504] objective=0.435951 det=0.435951 token_reg=0.000000
+[step 0505] objective=0.554660 det=0.554660 val_det=0.627613 token_reg=0.000000
+[step 0506] objective=0.360061 det=0.360061 token_reg=0.000000
+[step 0507] objective=0.362168 det=0.362168 token_reg=0.000000
+[step 0508] objective=0.535668 det=0.535668 token_reg=0.000000
+[step 0509] objective=0.308177 det=0.308177 token_reg=0.000000
+[step 0510] objective=0.421002 det=0.421002 val_det=0.623357 token_reg=0.000000
+[step 0511] objective=0.383892 det=0.383892 token_reg=0.000000
+[step 0512] objective=0.414117 det=0.414117 token_reg=0.000000
+[step 0513] objective=0.643007 det=0.643007 token_reg=0.000000
+[step 0514] objective=0.467086 det=0.467086 token_reg=0.000000
+[step 0515] objective=0.459176 det=0.459176 val_det=0.618723 token_reg=0.000000
+[step 0516] objective=0.178777 det=0.178777 token_reg=0.000000
+[step 0517] objective=0.543655 det=0.543655 token_reg=0.000000
+[step 0518] objective=0.491142 det=0.491142 token_reg=0.000000
+[step 0519] objective=0.616816 det=0.616816 token_reg=0.000000
+[step 0520] objective=0.525701 det=0.525701 val_det=0.592815 token_reg=0.000000
+[step 0521] objective=0.428613 det=0.428613 token_reg=0.000000
+[step 0522] objective=0.322329 det=0.322329 token_reg=0.000000
+[step 0523] objective=0.635215 det=0.635215 token_reg=0.000000
+[step 0524] objective=0.510730 det=0.510730 token_reg=0.000000
+[step 0525] objective=0.475447 det=0.475447 val_det=0.594732 token_reg=0.000000
+[step 0526] objective=0.398290 det=0.398290 token_reg=0.000000
+[step 0527] objective=0.423817 det=0.423817 token_reg=0.000000
+[step 0528] objective=0.457263 det=0.457263 token_reg=0.000000
+[step 0529] objective=0.338149 det=0.338149 token_reg=0.000000
+[step 0530] objective=0.148005 det=0.148005 val_det=0.604235 token_reg=0.000000
+[step 0531] objective=0.396078 det=0.396078 token_reg=0.000000
+[step 0532] objective=0.144239 det=0.144239 token_reg=0.000000
+[step 0533] objective=0.187354 det=0.187354 token_reg=0.000000
+[step 0534] objective=0.284794 det=0.284794 token_reg=0.000000
+[step 0535] objective=0.328785 det=0.328785 val_det=0.604929 token_reg=0.000000
+[step 0536] objective=0.486377 det=0.486377 token_reg=0.000000
+[step 0537] objective=0.402775 det=0.402775 token_reg=0.000000
+[step 0538] objective=0.376353 det=0.376353 token_reg=0.000000
+[step 0539] objective=0.530381 det=0.530381 token_reg=0.000000
+[step 0540] objective=0.066863 det=0.066863 val_det=0.604932 token_reg=0.000000
+[step 0541] objective=0.487687 det=0.487687 token_reg=0.000000
+[step 0542] objective=0.498210 det=0.498210 token_reg=0.000000
+[step 0543] objective=0.465781 det=0.465781 token_reg=0.000000
+[step 0544] objective=0.597016 det=0.597016 token_reg=0.000000
+[step 0545] objective=0.403312 det=0.403312 val_det=0.603399 token_reg=0.000000
+[step 0546] objective=0.443952 det=0.443952 token_reg=0.000000
+[step 0547] objective=0.478023 det=0.478023 token_reg=0.000000
+[step 0548] objective=0.396256 det=0.396256 token_reg=0.000000
+[step 0549] objective=0.339357 det=0.339357 token_reg=0.000000
+[step 0550] objective=0.359865 det=0.359865 val_det=0.629325 token_reg=0.000000
+[step 0551] objective=0.541162 det=0.541162 token_reg=0.000000
+[step 0552] objective=0.308617 det=0.308617 token_reg=0.000000
+[step 0553] objective=0.521538 det=0.521538 token_reg=0.000000
+[step 0554] objective=0.473692 det=0.473692 token_reg=0.000000
+[step 0555] objective=0.336341 det=0.336341 val_det=0.608533 token_reg=0.000000
+[step 0556] objective=0.324582 det=0.324582 token_reg=0.000000
+[step 0557] objective=0.535535 det=0.535535 token_reg=0.000000
+[step 0558] objective=0.542964 det=0.542964 token_reg=0.000000
+[step 0559] objective=0.546534 det=0.546534 token_reg=0.000000
+[step 0560] objective=0.539481 det=0.539481 val_det=0.604710 token_reg=0.000000
+[step 0561] objective=0.473084 det=0.473084 token_reg=0.000000
+[step 0562] objective=0.494106 det=0.494106 token_reg=0.000000
+[step 0563] objective=0.480283 det=0.480283 token_reg=0.000000
+[step 0564] objective=0.275661 det=0.275661 token_reg=0.000000
+[step 0565] objective=0.365196 det=0.365196 val_det=0.601351 token_reg=0.000000
+[step 0566] objective=0.486356 det=0.486356 token_reg=0.000000
+[step 0567] objective=0.535870 det=0.535870 token_reg=0.000000
+[step 0568] objective=0.469906 det=0.469906 token_reg=0.000000
+[step 0569] objective=0.433361 det=0.433361 token_reg=0.000000
+[step 0570] objective=0.415757 det=0.415757 val_det=0.613192 token_reg=0.000000
+[step 0571] objective=0.414933 det=0.414933 token_reg=0.000000
+[step 0572] objective=0.236350 det=0.236350 token_reg=0.000000
+[step 0573] objective=0.268472 det=0.268472 token_reg=0.000000
+[step 0574] objective=0.647522 det=0.647522 token_reg=0.000000
+[step 0575] objective=0.687082 det=0.687082 val_det=0.619432 token_reg=0.000000
+[step 0576] objective=0.585359 det=0.585359 token_reg=0.000000
+[step 0577] objective=0.374113 det=0.374113 token_reg=0.000000
+[step 0578] objective=0.388234 det=0.388234 token_reg=0.000000
+[step 0579] objective=0.652778 det=0.652778 token_reg=0.000000
+[step 0580] objective=0.297396 det=0.297396 val_det=0.625543 token_reg=0.000000
+[step 0581] objective=0.580398 det=0.580398 token_reg=0.000000
+[step 0582] objective=0.474554 det=0.474554 token_reg=0.000000
+[step 0583] objective=0.392915 det=0.392915 token_reg=0.000000
+[step 0584] objective=0.416058 det=0.416058 token_reg=0.000000
+[step 0585] objective=0.443413 det=0.443413 val_det=0.612397 token_reg=0.000000
+[step 0586] objective=0.226449 det=0.226449 token_reg=0.000000
+[step 0587] objective=0.490674 det=0.490674 token_reg=0.000000
+[step 0588] objective=0.524747 det=0.524747 token_reg=0.000000
+[step 0589] objective=0.637513 det=0.637513 token_reg=0.000000
+[step 0590] objective=0.442357 det=0.442357 val_det=0.615208 token_reg=0.000000
+[step 0591] objective=0.470121 det=0.470121 token_reg=0.000000
+[step 0592] objective=0.570425 det=0.570425 token_reg=0.000000
+[step 0593] objective=0.386743 det=0.386743 token_reg=0.000000
+[step 0594] objective=0.524586 det=0.524586 token_reg=0.000000
+[step 0595] objective=0.671652 det=0.671652 val_det=0.616687 token_reg=0.000000
+[step 0596] objective=0.219181 det=0.219181 token_reg=0.000000
+[step 0597] objective=0.703904 det=0.703904 token_reg=0.000000
+[step 0598] objective=0.468222 det=0.468222 token_reg=0.000000
+[step 0599] objective=0.511085 det=0.511085 token_reg=0.000000
+[step 0600] objective=0.324978 det=0.324978 val_det=0.616137 token_reg=0.000000
+[step 0601] objective=0.371100 det=0.371100 token_reg=0.000000
+[step 0602] objective=0.632061 det=0.632061 token_reg=0.000000
+[step 0603] objective=0.638455 det=0.638455 token_reg=0.000000
+[step 0604] objective=0.610393 det=0.610393 token_reg=0.000000
+[step 0605] objective=0.365098 det=0.365098 val_det=0.616069 token_reg=0.000000
+[step 0606] objective=0.464304 det=0.464304 token_reg=0.000000
+[step 0607] objective=0.449780 det=0.449780 token_reg=0.000000
+[step 0608] objective=0.571210 det=0.571210 token_reg=0.000000
+[step 0609] objective=0.508184 det=0.508184 token_reg=0.000000
+[step 0610] objective=0.452087 det=0.452087 val_det=0.628125 token_reg=0.000000
+[step 0611] objective=0.644298 det=0.644298 token_reg=0.000000
+[step 0612] objective=0.322155 det=0.322155 token_reg=0.000000
+[step 0613] objective=0.343907 det=0.343907 token_reg=0.000000
+[step 0614] objective=0.552751 det=0.552751 token_reg=0.000000
+[step 0615] objective=0.521454 det=0.521454 val_det=0.604521 token_reg=0.000000
+[step 0616] objective=0.455267 det=0.455267 token_reg=0.000000
+[step 0617] objective=0.555701 det=0.555701 token_reg=0.000000
+[step 0618] objective=0.558618 det=0.558618 token_reg=0.000000
+[step 0619] objective=0.483689 det=0.483689 token_reg=0.000000
+[step 0620] objective=0.369971 det=0.369971 val_det=0.624915 token_reg=0.000000
+[step 0621] objective=0.417431 det=0.417431 token_reg=0.000000
+[step 0622] objective=0.407755 det=0.407755 token_reg=0.000000
+[step 0623] objective=0.597925 det=0.597925 token_reg=0.000000
+[step 0624] objective=0.586045 det=0.586045 token_reg=0.000000
+[step 0625] objective=0.611547 det=0.611547 val_det=0.606486 token_reg=0.000000
+[step 0626] objective=0.612807 det=0.612807 token_reg=0.000000
+[step 0627] objective=0.465319 det=0.465319 token_reg=0.000000
+[step 0628] objective=0.305422 det=0.305422 token_reg=0.000000
+[step 0629] objective=0.729853 det=0.729853 token_reg=0.000000
+[step 0630] objective=0.669911 det=0.669911 val_det=0.608394 token_reg=0.000000
+[step 0631] objective=0.543907 det=0.543907 token_reg=0.000000
+[step 0632] objective=0.513388 det=0.513388 token_reg=0.000000
+[step 0633] objective=0.505165 det=0.505165 token_reg=0.000000
+[step 0634] objective=0.596035 det=0.596035 token_reg=0.000000
+[step 0635] objective=0.335461 det=0.335461 val_det=0.608682 token_reg=0.000000
+[step 0636] objective=0.534786 det=0.534786 token_reg=0.000000
+[step 0637] objective=0.161176 det=0.161176 token_reg=0.000000
+[step 0638] objective=0.453595 det=0.453595 token_reg=0.000000
+[step 0639] objective=0.369883 det=0.369883 token_reg=0.000000
+[step 0640] objective=0.222378 det=0.222378 val_det=0.630796 token_reg=0.000000
+[step 0641] objective=0.430506 det=0.430506 token_reg=0.000000
+[step 0642] objective=0.542034 det=0.542034 token_reg=0.000000
+[step 0643] objective=0.528931 det=0.528931 token_reg=0.000000
+[step 0644] objective=0.424411 det=0.424411 token_reg=0.000000
+[step 0645] objective=0.378512 det=0.378512 val_det=0.614951 token_reg=0.000000
+[step 0646] objective=0.571159 det=0.571159 token_reg=0.000000
+[step 0647] objective=0.304776 det=0.304776 token_reg=0.000000
+[step 0648] objective=0.530856 det=0.530856 token_reg=0.000000
+[step 0649] objective=0.509140 det=0.509140 token_reg=0.000000
+[step 0650] objective=0.508036 det=0.508036 val_det=0.608805 token_reg=0.000000
+[step 0651] objective=0.451381 det=0.451381 token_reg=0.000000
+[step 0652] objective=0.328777 det=0.328777 token_reg=0.000000
+[step 0653] objective=0.282448 det=0.282448 token_reg=0.000000
+[step 0654] objective=0.528465 det=0.528465 token_reg=0.000000
+[step 0655] objective=0.466646 det=0.466646 val_det=0.628313 token_reg=0.000000
+[step 0656] objective=0.313765 det=0.313765 token_reg=0.000000
+[step 0657] objective=0.382290 det=0.382290 token_reg=0.000000
+[step 0658] objective=0.492291 det=0.492291 token_reg=0.000000
+[step 0659] objective=0.502283 det=0.502283 token_reg=0.000000
+[step 0660] objective=0.497835 det=0.497835 val_det=0.615469 token_reg=0.000000
+[step 0661] objective=0.576774 det=0.576774 token_reg=0.000000
+[step 0662] objective=0.403216 det=0.403216 token_reg=0.000000
+[step 0663] objective=0.432376 det=0.432376 token_reg=0.000000
+[step 0664] objective=0.535217 det=0.535217 token_reg=0.000000
+[step 0665] objective=0.571613 det=0.571613 val_det=0.612692 token_reg=0.000000
+[step 0666] objective=0.406514 det=0.406514 token_reg=0.000000
+[step 0667] objective=0.235026 det=0.235026 token_reg=0.000000
+[step 0668] objective=0.520443 det=0.520443 token_reg=0.000000
+[step 0669] objective=0.252860 det=0.252860 token_reg=0.000000
+[step 0670] objective=0.479696 det=0.479696 val_det=0.615087 token_reg=0.000000
+[step 0671] objective=0.570107 det=0.570107 token_reg=0.000000
+[step 0672] objective=0.475090 det=0.475090 token_reg=0.000000
+[step 0673] objective=0.500795 det=0.500795 token_reg=0.000000
+[step 0674] objective=0.216152 det=0.216152 token_reg=0.000000
+[step 0675] objective=0.441397 det=0.441397 val_det=0.613282 token_reg=0.000000
+[step 0676] objective=0.369971 det=0.369971 token_reg=0.000000
+[step 0677] objective=0.480853 det=0.480853 token_reg=0.000000
+[step 0678] objective=0.611522 det=0.611522 token_reg=0.000000
+[step 0679] objective=0.511668 det=0.511668 token_reg=0.000000
+[step 0680] objective=0.530039 det=0.530039 val_det=0.614911 token_reg=0.000000
+[step 0681] objective=0.554136 det=0.554136 token_reg=0.000000
+[step 0682] objective=0.297924 det=0.297924 token_reg=0.000000
+[step 0683] objective=0.201678 det=0.201678 token_reg=0.000000
+[step 0684] objective=0.412481 det=0.412481 token_reg=0.000000
+[step 0685] objective=0.436781 det=0.436781 val_det=0.615358 token_reg=0.000000
+[step 0686] objective=0.239457 det=0.239457 token_reg=0.000000
+[step 0687] objective=0.442271 det=0.442271 token_reg=0.000000
+[step 0688] objective=0.439796 det=0.439796 token_reg=0.000000
+[step 0689] objective=0.397087 det=0.397087 token_reg=0.000000
+[step 0690] objective=0.403673 det=0.403673 val_det=0.617523 token_reg=0.000000
+[step 0691] objective=0.547889 det=0.547889 token_reg=0.000000
+[step 0692] objective=0.554026 det=0.554026 token_reg=0.000000
+[step 0693] objective=0.711487 det=0.711487 token_reg=0.000000
+[step 0694] objective=0.462609 det=0.462609 token_reg=0.000000
+[step 0695] objective=0.580416 det=0.580416 val_det=0.611708 token_reg=0.000000
+[step 0696] objective=0.264874 det=0.264874 token_reg=0.000000
+[step 0697] objective=0.582196 det=0.582196 token_reg=0.000000
+[step 0698] objective=0.535321 det=0.535321 token_reg=0.000000
+[step 0699] objective=0.611571 det=0.611571 token_reg=0.000000
+[step 0700] objective=0.349812 det=0.349812 val_det=0.615914 token_reg=0.000000
+[step 0701] objective=0.592250 det=0.592250 token_reg=0.000000
+[step 0702] objective=0.547063 det=0.547063 token_reg=0.000000
+[step 0703] objective=0.311383 det=0.311383 token_reg=0.000000
+[step 0704] objective=0.475882 det=0.475882 token_reg=0.000000
+[step 0705] objective=0.652186 det=0.652186 val_det=0.620585 token_reg=0.000000
+[step 0706] objective=0.578484 det=0.578484 token_reg=0.000000
+[step 0707] objective=0.543887 det=0.543887 token_reg=0.000000
+[step 0708] objective=0.353689 det=0.353689 token_reg=0.000000
+[step 0709] objective=0.227285 det=0.227285 token_reg=0.000000
+[step 0710] objective=0.683370 det=0.683370 val_det=0.613149 token_reg=0.000000
+[step 0711] objective=0.434104 det=0.434104 token_reg=0.000000
+[step 0712] objective=0.489981 det=0.489981 token_reg=0.000000
+[step 0713] objective=0.531545 det=0.531545 token_reg=0.000000
+[step 0714] objective=0.520078 det=0.520078 token_reg=0.000000
+[step 0715] objective=0.627162 det=0.627162 val_det=0.613027 token_reg=0.000000
+[step 0716] objective=0.334486 det=0.334486 token_reg=0.000000
+[step 0717] objective=0.517966 det=0.517966 token_reg=0.000000
+[step 0718] objective=0.600937 det=0.600937 token_reg=0.000000
+[step 0719] objective=0.288944 det=0.288944 token_reg=0.000000
+[step 0720] objective=0.369604 det=0.369604 val_det=0.616727 token_reg=0.000000
+[step 0721] objective=0.689823 det=0.689823 token_reg=0.000000
+[step 0722] objective=0.443214 det=0.443214 token_reg=0.000000
+[step 0723] objective=0.134879 det=0.134879 token_reg=0.000000
+[step 0724] objective=0.436618 det=0.436618 token_reg=0.000000
+[step 0725] objective=0.565483 det=0.565483 val_det=0.618478 token_reg=0.000000
+[step 0726] objective=0.364491 det=0.364491 token_reg=0.000000
+[step 0727] objective=0.539087 det=0.539087 token_reg=0.000000
+[step 0728] objective=0.519439 det=0.519439 token_reg=0.000000
+[step 0729] objective=0.584364 det=0.584364 token_reg=0.000000
+[step 0730] objective=0.523148 det=0.523148 val_det=0.614096 token_reg=0.000000
+[step 0731] objective=0.510649 det=0.510649 token_reg=0.000000
+[step 0732] objective=0.551625 det=0.551625 token_reg=0.000000
+[step 0733] objective=0.450281 det=0.450281 token_reg=0.000000
+[step 0734] objective=0.283283 det=0.283283 token_reg=0.000000
+[step 0735] objective=0.589841 det=0.589841 val_det=0.613645 token_reg=0.000000
+[step 0736] objective=0.315580 det=0.315580 token_reg=0.000000
+[step 0737] objective=0.553489 det=0.553489 token_reg=0.000000
+[step 0738] objective=0.580488 det=0.580488 token_reg=0.000000
+[step 0739] objective=0.543646 det=0.543646 token_reg=0.000000
+[step 0740] objective=0.557335 det=0.557335 val_det=0.617780 token_reg=0.000000
+[step 0741] objective=0.495785 det=0.495785 token_reg=0.000000
+[step 0742] objective=0.564725 det=0.564725 token_reg=0.000000
+[step 0743] objective=0.430436 det=0.430436 token_reg=0.000000
+[step 0744] objective=0.336643 det=0.336643 token_reg=0.000000
+[step 0745] objective=0.545125 det=0.545125 val_det=0.609564 token_reg=0.000000
+[step 0746] objective=0.568415 det=0.568415 token_reg=0.000000
+[step 0747] objective=0.303803 det=0.303803 token_reg=0.000000
+[step 0748] objective=0.490184 det=0.490184 token_reg=0.000000
+[step 0749] objective=0.416162 det=0.416162 token_reg=0.000000
+[step 0750] objective=0.610015 det=0.610015 val_det=0.603451 token_reg=0.000000
+[step 0751] objective=0.509670 det=0.509670 token_reg=0.000000
+[step 0752] objective=0.290592 det=0.290592 token_reg=0.000000
+[step 0753] objective=0.529293 det=0.529293 token_reg=0.000000
+[step 0754] objective=0.295499 det=0.295499 token_reg=0.000000
+[step 0755] objective=0.386455 det=0.386455 val_det=0.603521 token_reg=0.000000
+[step 0756] objective=0.589689 det=0.589689 token_reg=0.000000
+[step 0757] objective=0.579428 det=0.579428 token_reg=0.000000
+[step 0758] objective=0.571525 det=0.571525 token_reg=0.000000
+[step 0759] objective=0.608027 det=0.608027 token_reg=0.000000
+[step 0760] objective=0.648157 det=0.648157 val_det=0.611397 token_reg=0.000000
+[step 0761] objective=0.533773 det=0.533773 token_reg=0.000000
+[step 0762] objective=0.634593 det=0.634593 token_reg=0.000000
+[step 0763] objective=0.202042 det=0.202042 token_reg=0.000000
+[step 0764] objective=0.459420 det=0.459420 token_reg=0.000000
+[step 0765] objective=0.299374 det=0.299374 val_det=0.608747 token_reg=0.000000
+[step 0766] objective=0.473711 det=0.473711 token_reg=0.000000
+[step 0767] objective=0.415111 det=0.415111 token_reg=0.000000
+[step 0768] objective=0.600726 det=0.600726 token_reg=0.000000
+[step 0769] objective=0.602372 det=0.602372 token_reg=0.000000
+[step 0770] objective=0.459629 det=0.459629 val_det=0.601439 token_reg=0.000000
+[step 0771] objective=0.724951 det=0.724951 token_reg=0.000000
+[step 0772] objective=0.487183 det=0.487183 token_reg=0.000000
+[step 0773] objective=0.478408 det=0.478408 token_reg=0.000000
+[step 0774] objective=0.544449 det=0.544449 token_reg=0.000000
+[step 0775] objective=0.637646 det=0.637646 val_det=0.601012 token_reg=0.000000
+[step 0776] objective=0.519772 det=0.519772 token_reg=0.000000
+[step 0777] objective=0.410405 det=0.410405 token_reg=0.000000
+[step 0778] objective=0.450143 det=0.450143 token_reg=0.000000
+[step 0779] objective=0.698389 det=0.698389 token_reg=0.000000
+[step 0780] objective=0.629471 det=0.629471 val_det=0.603079 token_reg=0.000000
+[step 0781] objective=0.553014 det=0.553014 token_reg=0.000000
+[step 0782] objective=0.523580 det=0.523580 token_reg=0.000000
+[step 0783] objective=0.343316 det=0.343316 token_reg=0.000000
+[step 0784] objective=0.334632 det=0.334632 token_reg=0.000000
+[step 0785] objective=0.442479 det=0.442479 val_det=0.602283 token_reg=0.000000
+[step 0786] objective=0.395876 det=0.395876 token_reg=0.000000
+[step 0787] objective=0.331254 det=0.331254 token_reg=0.000000
+[step 0788] objective=0.435156 det=0.435156 token_reg=0.000000
+[step 0789] objective=0.141323 det=0.141323 token_reg=0.000000
+[step 0790] objective=0.442426 det=0.442426 val_det=0.617038 token_reg=0.000000
+[step 0791] objective=0.372589 det=0.372589 token_reg=0.000000
+[step 0792] objective=0.638402 det=0.638402 token_reg=0.000000
+[step 0793] objective=0.450295 det=0.450295 token_reg=0.000000
+[step 0794] objective=0.474912 det=0.474912 token_reg=0.000000
+[step 0795] objective=0.645490 det=0.645490 val_det=0.614205 token_reg=0.000000
+[step 0796] objective=0.591536 det=0.591536 token_reg=0.000000
+[step 0797] objective=0.303638 det=0.303638 token_reg=0.000000
+[step 0798] objective=0.557061 det=0.557061 token_reg=0.000000
+[step 0799] objective=0.387901 det=0.387901 token_reg=0.000000
+[step 0800] objective=0.590568 det=0.590568 val_det=0.613477 token_reg=0.000000
+[step 0801] objective=0.666965 det=0.666965 token_reg=0.000000
+[step 0802] objective=0.645903 det=0.645903 token_reg=0.000000
+[step 0803] objective=0.444475 det=0.444475 token_reg=0.000000
+[step 0804] objective=0.682764 det=0.682764 token_reg=0.000000
+[step 0805] objective=0.325902 det=0.325902 val_det=0.612290 token_reg=0.000000
+[step 0806] objective=0.362318 det=0.362318 token_reg=0.000000
+[step 0807] objective=0.656247 det=0.656247 token_reg=0.000000
+[step 0808] objective=0.237968 det=0.237968 token_reg=0.000000
+[step 0809] objective=0.266845 det=0.266845 token_reg=0.000000
+[step 0810] objective=0.424737 det=0.424737 val_det=0.610159 token_reg=0.000000
+[step 0811] objective=0.478447 det=0.478447 token_reg=0.000000
+[step 0812] objective=0.350157 det=0.350157 token_reg=0.000000
+[step 0813] objective=0.619997 det=0.619997 token_reg=0.000000
+[step 0814] objective=0.635795 det=0.635795 token_reg=0.000000
+[step 0815] objective=0.484077 det=0.484077 val_det=0.613619 token_reg=0.000000
+[step 0816] objective=0.668063 det=0.668063 token_reg=0.000000
+[step 0817] objective=0.328165 det=0.328165 token_reg=0.000000
+[step 0818] objective=0.484581 det=0.484581 token_reg=0.000000
+[step 0819] objective=0.529889 det=0.529889 token_reg=0.000000
+[step 0820] objective=0.460092 det=0.460092 val_det=0.618862 token_reg=0.000000
+[step 0821] objective=0.468000 det=0.468000 token_reg=0.000000
+[step 0822] objective=0.468875 det=0.468875 token_reg=0.000000
+[step 0823] objective=0.535221 det=0.535221 token_reg=0.000000
+[step 0824] objective=0.437057 det=0.437057 token_reg=0.000000
+[step 0825] objective=0.227229 det=0.227229 val_det=0.620909 token_reg=0.000000
+[step 0826] objective=0.422281 det=0.422281 token_reg=0.000000
+[step 0827] objective=0.532815 det=0.532815 token_reg=0.000000
+[step 0828] objective=0.154021 det=0.154021 token_reg=0.000000
+[step 0829] objective=0.380268 det=0.380268 token_reg=0.000000
+[step 0830] objective=0.342992 det=0.342992 val_det=0.625292 token_reg=0.000000
+[step 0831] objective=0.575576 det=0.575576 token_reg=0.000000
+[step 0832] objective=0.609097 det=0.609097 token_reg=0.000000
+[step 0833] objective=0.617166 det=0.617166 token_reg=0.000000
+[step 0834] objective=0.595055 det=0.595055 token_reg=0.000000
+[step 0835] objective=0.607043 det=0.607043 val_det=0.631426 token_reg=0.000000
+[step 0836] objective=0.573820 det=0.573820 token_reg=0.000000
+[step 0837] objective=0.470247 det=0.470247 token_reg=0.000000
+[step 0838] objective=0.357953 det=0.357953 token_reg=0.000000
+[step 0839] objective=0.573508 det=0.573508 token_reg=0.000000
+[step 0840] objective=0.431527 det=0.431527 val_det=0.632865 token_reg=0.000000
+[step 0841] objective=0.360475 det=0.360475 token_reg=0.000000
+[step 0842] objective=0.500688 det=0.500688 token_reg=0.000000
+[step 0843] objective=0.514281 det=0.514281 token_reg=0.000000
+[step 0844] objective=0.267212 det=0.267212 token_reg=0.000000
+[step 0845] objective=0.574026 det=0.574026 val_det=0.639815 token_reg=0.000000
+[step 0846] objective=0.482765 det=0.482765 token_reg=0.000000
+[step 0847] objective=0.455597 det=0.455597 token_reg=0.000000
+[step 0848] objective=0.287628 det=0.287628 token_reg=0.000000
+[step 0849] objective=0.473238 det=0.473238 token_reg=0.000000
+[step 0850] objective=0.720683 det=0.720683 val_det=0.632063 token_reg=0.000000
+[step 0851] objective=0.724380 det=0.724380 token_reg=0.000000
+[step 0852] objective=0.496371 det=0.496371 token_reg=0.000000
+[step 0853] objective=0.653375 det=0.653375 token_reg=0.000000
+[step 0854] objective=0.495456 det=0.495456 token_reg=0.000000
+[step 0855] objective=0.354742 det=0.354742 val_det=0.627714 token_reg=0.000000
+[step 0856] objective=0.486384 det=0.486384 token_reg=0.000000
+[step 0857] objective=0.422060 det=0.422060 token_reg=0.000000
+[step 0858] objective=0.350042 det=0.350042 token_reg=0.000000
+[step 0859] objective=0.485570 det=0.485570 token_reg=0.000000
+[step 0860] objective=0.440547 det=0.440547 val_det=0.636070 token_reg=0.000000
+[step 0861] objective=0.520819 det=0.520819 token_reg=0.000000
+[step 0862] objective=0.278387 det=0.278387 token_reg=0.000000
+[step 0863] objective=0.501860 det=0.501860 token_reg=0.000000
+[step 0864] objective=0.260904 det=0.260904 token_reg=0.000000
+[step 0865] objective=0.485666 det=0.485666 val_det=0.633439 token_reg=0.000000
+[step 0866] objective=0.525218 det=0.525218 token_reg=0.000000
+[step 0867] objective=0.260705 det=0.260705 token_reg=0.000000
+[step 0868] objective=0.576615 det=0.576615 token_reg=0.000000
+[step 0869] objective=0.514373 det=0.514373 token_reg=0.000000
+[step 0870] objective=0.529849 det=0.529849 val_det=0.621716 token_reg=0.000000
+[step 0871] objective=0.365235 det=0.365235 token_reg=0.000000
+[step 0872] objective=0.492252 det=0.492252 token_reg=0.000000
+[step 0873] objective=0.598184 det=0.598184 token_reg=0.000000
+[step 0874] objective=0.427323 det=0.427323 token_reg=0.000000
+[step 0875] objective=0.354300 det=0.354300 val_det=0.613257 token_reg=0.000000
+[step 0876] objective=0.447483 det=0.447483 token_reg=0.000000
+[step 0877] objective=0.540871 det=0.540871 token_reg=0.000000
+[step 0878] objective=0.203838 det=0.203838 token_reg=0.000000
+[step 0879] objective=0.539299 det=0.539299 token_reg=0.000000
+[step 0880] objective=0.405695 det=0.405695 val_det=0.593353 token_reg=0.000000
+[step 0881] objective=0.494270 det=0.494270 token_reg=0.000000
+[step 0882] objective=0.433056 det=0.433056 token_reg=0.000000
+[step 0883] objective=0.365558 det=0.365558 token_reg=0.000000
+[step 0884] objective=0.250014 det=0.250014 token_reg=0.000000
+[step 0885] objective=0.474752 det=0.474752 val_det=0.622587 token_reg=0.000000
+[step 0886] objective=0.284231 det=0.284231 token_reg=0.000000
+[step 0887] objective=0.373732 det=0.373732 token_reg=0.000000
+[step 0888] objective=0.363618 det=0.363618 token_reg=0.000000
+[step 0889] objective=0.382494 det=0.382494 token_reg=0.000000
+[step 0890] objective=0.402377 det=0.402377 val_det=0.618295 token_reg=0.000000
+[step 0891] objective=0.373582 det=0.373582 token_reg=0.000000
+[step 0892] objective=0.630378 det=0.630378 token_reg=0.000000
+[step 0893] objective=0.398526 det=0.398526 token_reg=0.000000
+[step 0894] objective=0.206409 det=0.206409 token_reg=0.000000
+[step 0895] objective=0.490906 det=0.490906 val_det=0.627632 token_reg=0.000000
+[step 0896] objective=0.468095 det=0.468095 token_reg=0.000000
+[step 0897] objective=0.581813 det=0.581813 token_reg=0.000000
+[step 0898] objective=0.300695 det=0.300695 token_reg=0.000000
+[step 0899] objective=0.544041 det=0.544041 token_reg=0.000000
+[step 0900] objective=0.584387 det=0.584387 val_det=0.634529 token_reg=0.000000
+[step 0901] objective=0.593971 det=0.593971 token_reg=0.000000
+[step 0902] objective=0.393472 det=0.393472 token_reg=0.000000
+[step 0903] objective=0.558664 det=0.558664 token_reg=0.000000
+[step 0904] objective=0.418005 det=0.418005 token_reg=0.000000
+[step 0905] objective=0.432700 det=0.432700 val_det=0.635907 token_reg=0.000000
+[step 0906] objective=0.465685 det=0.465685 token_reg=0.000000
+[step 0907] objective=0.286248 det=0.286248 token_reg=0.000000
+[step 0908] objective=0.403265 det=0.403265 token_reg=0.000000
+[step 0909] objective=0.546290 det=0.546290 token_reg=0.000000
+[step 0910] objective=0.495515 det=0.495515 val_det=0.639072 token_reg=0.000000
+[step 0911] objective=0.633008 det=0.633008 token_reg=0.000000
+[step 0912] objective=0.335390 det=0.335390 token_reg=0.000000
+[step 0913] objective=0.400033 det=0.400033 token_reg=0.000000
+[step 0914] objective=0.449509 det=0.449509 token_reg=0.000000
+[step 0915] objective=0.422075 det=0.422075 val_det=0.638609 token_reg=0.000000
+[step 0916] objective=0.448148 det=0.448148 token_reg=0.000000
+[step 0917] objective=0.437655 det=0.437655 token_reg=0.000000
+[step 0918] objective=0.587135 det=0.587135 token_reg=0.000000
+[step 0919] objective=0.613442 det=0.613442 token_reg=0.000000
+[step 0920] objective=0.403618 det=0.403618 val_det=0.633719 token_reg=0.000000
+[step 0921] objective=0.275464 det=0.275464 token_reg=0.000000
+[step 0922] objective=0.377172 det=0.377172 token_reg=0.000000
+[step 0923] objective=0.359917 det=0.359917 token_reg=0.000000
+[step 0924] objective=0.471117 det=0.471117 token_reg=0.000000
+[step 0925] objective=0.389188 det=0.389188 val_det=0.644648 token_reg=0.000000
+[step 0926] objective=0.435656 det=0.435656 token_reg=0.000000
+[step 0927] objective=0.650509 det=0.650509 token_reg=0.000000
+[step 0928] objective=0.418812 det=0.418812 token_reg=0.000000
+[step 0929] objective=0.454561 det=0.454561 token_reg=0.000000
+[step 0930] objective=0.437729 det=0.437729 val_det=0.636580 token_reg=0.000000
+[step 0931] objective=0.637923 det=0.637923 token_reg=0.000000
+[step 0932] objective=0.657060 det=0.657060 token_reg=0.000000
+[step 0933] objective=0.422911 det=0.422911 token_reg=0.000000
+[step 0934] objective=0.550281 det=0.550281 token_reg=0.000000
+[step 0935] objective=0.387064 det=0.387064 val_det=0.630629 token_reg=0.000000
+[step 0936] objective=0.517669 det=0.517669 token_reg=0.000000
+[step 0937] objective=0.468082 det=0.468082 token_reg=0.000000
+[step 0938] objective=0.424158 det=0.424158 token_reg=0.000000
+[step 0939] objective=0.693917 det=0.693917 token_reg=0.000000
+[step 0940] objective=0.398987 det=0.398987 val_det=0.627756 token_reg=0.000000
+[step 0941] objective=0.408972 det=0.408972 token_reg=0.000000
+[step 0942] objective=0.584415 det=0.584415 token_reg=0.000000
+[step 0943] objective=0.605856 det=0.605856 token_reg=0.000000
+[step 0944] objective=0.520448 det=0.520448 token_reg=0.000000
+[step 0945] objective=0.408819 det=0.408819 val_det=0.606711 token_reg=0.000000
+[step 0946] objective=0.404151 det=0.404151 token_reg=0.000000
+[step 0947] objective=0.366104 det=0.366104 token_reg=0.000000
+[step 0948] objective=0.501992 det=0.501992 token_reg=0.000000
+[step 0949] objective=0.442701 det=0.442701 token_reg=0.000000
+[step 0950] objective=0.308973 det=0.308973 val_det=0.606371 token_reg=0.000000
+[step 0951] objective=0.472465 det=0.472465 token_reg=0.000000
+[step 0952] objective=0.282751 det=0.282751 token_reg=0.000000
+[step 0953] objective=0.525695 det=0.525695 token_reg=0.000000
+[step 0954] objective=0.482825 det=0.482825 token_reg=0.000000
+[step 0955] objective=0.291654 det=0.291654 val_det=0.622052 token_reg=0.000000
+[step 0956] objective=0.414954 det=0.414954 token_reg=0.000000
+[step 0957] objective=0.523785 det=0.523785 token_reg=0.000000
+[step 0958] objective=0.493240 det=0.493240 token_reg=0.000000
+[step 0959] objective=0.565691 det=0.565691 token_reg=0.000000
+[step 0960] objective=0.497499 det=0.497499 val_det=0.613991 token_reg=0.000000
+[step 0961] objective=0.551464 det=0.551464 token_reg=0.000000
+[step 0962] objective=0.441175 det=0.441175 token_reg=0.000000
+[step 0963] objective=0.471931 det=0.471931 token_reg=0.000000
+[step 0964] objective=0.395239 det=0.395239 token_reg=0.000000
+[step 0965] objective=0.553257 det=0.553257 val_det=0.611875 token_reg=0.000000
+[step 0966] objective=0.445158 det=0.445158 token_reg=0.000000
+[step 0967] objective=0.379297 det=0.379297 token_reg=0.000000
+[step 0968] objective=0.485695 det=0.485695 token_reg=0.000000
+[step 0969] objective=0.460609 det=0.460609 token_reg=0.000000
+[step 0970] objective=0.329333 det=0.329333 val_det=0.600804 token_reg=0.000000
+[step 0971] objective=0.650414 det=0.650414 token_reg=0.000000
+[step 0972] objective=0.542943 det=0.542943 token_reg=0.000000
+[step 0973] objective=0.378724 det=0.378724 token_reg=0.000000
+[step 0974] objective=0.386113 det=0.386113 token_reg=0.000000
+[step 0975] objective=0.429474 det=0.429474 val_det=0.607093 token_reg=0.000000
+[step 0976] objective=0.407208 det=0.407208 token_reg=0.000000
+[step 0977] objective=0.350428 det=0.350428 token_reg=0.000000
+[step 0978] objective=0.515995 det=0.515995 token_reg=0.000000
+[step 0979] objective=0.570882 det=0.570882 token_reg=0.000000
+[step 0980] objective=0.335928 det=0.335928 val_det=0.611911 token_reg=0.000000
+[step 0981] objective=0.502480 det=0.502480 token_reg=0.000000
+[step 0982] objective=0.685633 det=0.685633 token_reg=0.000000
+[step 0983] objective=0.467397 det=0.467397 token_reg=0.000000
+[step 0984] objective=0.399673 det=0.399673 token_reg=0.000000
+[step 0985] objective=0.450064 det=0.450064 val_det=0.621096 token_reg=0.000000
+[step 0986] objective=0.278304 det=0.278304 token_reg=0.000000
+[step 0987] objective=0.740837 det=0.740837 token_reg=0.000000
+[step 0988] objective=0.406733 det=0.406733 token_reg=0.000000
+[step 0989] objective=0.397208 det=0.397208 token_reg=0.000000
+[step 0990] objective=0.576462 det=0.576462 val_det=0.625313 token_reg=0.000000
+[step 0991] objective=0.596837 det=0.596837 token_reg=0.000000
+[step 0992] objective=0.456058 det=0.456058 token_reg=0.000000
+[step 0993] objective=0.488171 det=0.488171 token_reg=0.000000
+[step 0994] objective=0.333868 det=0.333868 token_reg=0.000000
+[step 0995] objective=0.554912 det=0.554912 val_det=0.625242 token_reg=0.000000
+[step 0996] objective=0.470307 det=0.470307 token_reg=0.000000
+[step 0997] objective=0.502931 det=0.502931 token_reg=0.000000
+[step 0998] objective=0.568929 det=0.568929 token_reg=0.000000
+[step 0999] objective=0.404282 det=0.404282 token_reg=0.000000
+[step 1000] objective=0.384178 det=0.384178 val_det=0.627187 token_reg=0.000000
+Training complete. Outputs saved to: runs/run-20260428-162348

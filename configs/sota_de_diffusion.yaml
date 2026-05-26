@@ -1,0 +1,79 @@
+seed: 42
+
+data:
+  images_dir: "./data_dogs"
+  extensions: [".jpg", ".jpeg", ".png", ".webp"]
+
+run:
+  output_root: "./runs"
+  save_every: 5
+  save_debug_every: 0
+
+detector:
+  backend: "ultralytics_yolo"
+  model: "yolo11n.pt"
+  class_id: 16
+  conf_threshold: 0.25
+  imgsz: 640
+  device: "auto"
+
+generator:
+  backend: "sd15_diffusers"
+  device: "auto"
+  patch_size: 128
+  model_mode: "sd15_lcm"
+  sd15_base_model_id: "runwayml/stable-diffusion-v1-5"
+  lcm_lora_id: "latent-consistency/lcm-lora-sdv1-5"
+  sd_turbo_model_id: "stabilityai/sd-turbo"
+  num_inference_steps: 4
+  guidance_scale: 1.0
+  prompt_template: "a high quality photo of a {token}"
+  optimized_token: "texture"
+  single_token_only: true
+
+eot:
+  enabled: true
+  max_rotate_deg: 12.0
+  max_translate: 0.08
+  scale_jitter: 0.10
+  brightness_jitter: 0.10
+  contrast_jitter: 0.20
+  blur_enabled: true
+  noise_std: 0.02
+
+eot3d:
+  enabled: false
+
+objective:
+  token_reg_weight: 0.003
+  asr_success_threshold: 0.0 # ASR = fraction of images with no target-class detection.
+
+train:
+  steps: 1000
+  batch_size: 5
+  de_train_size: 32 # 6GB VRAM-friendly universal set for diffusion runs.
+  fitness_repeats: 3 # Average candidate fitness over multiple EoT draws.
+  eval_batch_size: 2 # Candidate render chunk size (major VRAM lever for diffusion).
+  detector_eval_batch_size: 4 # Detector scoring chunk size to prevent OOM.
+  patch_scale: 0.22
+  random_location: true
+  placement_mode: "target_box"
+
+optimizer:
+  name: "de"
+  population: 24
+  F: 0.5
+  CR: 0.9
+  bounds: [-3.0, 3.0] # Diffusion latents and tokens are roughly standard normal
+
+validation:
+  enabled: true
+  every: 5
+  batch_size: 12
+  repeats: 2
+  use_eot: true
+  early_stop_patience: 0
+  random_location: true
+
+transfer_eval:
+  enabled: false

@@ -1,0 +1,83 @@
+seed: 42
+
+data:
+  images_dir: "./data/images"
+  extensions: [".jpg", ".jpeg", ".png", ".webp"]
+
+run:
+  output_root: "./runs"
+  save_every: 10
+  save_debug_every: 0
+
+detector:
+  backend: "ultralytics_yolo"
+  model: "yolo11n.pt"
+  class_id: 0
+  conf_threshold: 0.25
+  imgsz: 640
+  device: "auto"
+
+generator:
+  backend: "pixel_patch"
+  device: "auto"
+  patch_size: 128
+
+eot:
+  enabled: true
+  max_rotate_deg: 12.0
+  max_translate: 0.08
+  scale_jitter: 0.10
+  brightness_jitter: 0.10
+  contrast_jitter: 0.20
+  blur_enabled: true
+  noise_std: 0.02
+
+eot3d:
+  enabled: false
+
+objective:
+  token_reg_weight: 0.0
+
+train:
+  steps: 1000
+  batch_size: 5
+  eval_batch_size: 16
+  patch_scale: 0.35
+  random_location: false
+  placement_mode: "target_box"
+
+optimizer:
+  name: "nes"
+  population: 8
+  sigma: 0.03
+  lr: 0.15
+
+validation:
+  enabled: true
+  every: 5
+  batch_size: 8
+  repeats: 3
+  use_eot: false
+  early_stop_patience: 0
+  random_location: false
+
+transfer_eval:
+  enabled: false
+  detector:
+    backend: "ultralytics_rtdetr"
+    model: "rtdetr-l.pt"
+    class_id: 0
+    conf_threshold: 0.25
+    imgsz: 640
+    device: "auto"
+
+coevolution:
+  enabled: false
+  rounds: 2
+  hardened_detector:
+    backend: "ultralytics_yolo"
+    model: "yolo11s.pt"
+    class_id: 0
+    conf_threshold: 0.25
+    imgsz: 640
+    device: "auto"

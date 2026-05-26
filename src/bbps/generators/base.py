@@ -23,6 +23,14 @@ class GeneratorAdapter(ABC):
         """Return patch tensor [3, H, W] in [0, 1]."""
         raise NotImplementedError
 
+    def render_patch_batch(self, params_batch: list[dict[str, torch.Tensor]]) -> torch.Tensor:
+        """
+        Return patch tensor batch [N, 3, H, W] in [0, 1].
+        Default fallback calls render_patch one-by-one.
+        """
+        patches = [self.render_patch(params) for params in params_batch]
+        return torch.stack(patches, dim=0)
+
     @abstractmethod
     def regularization(self, params: dict[str, torch.Tensor]) -> torch.Tensor:
         raise NotImplementedError

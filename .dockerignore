@@ -1,0 +1,10 @@
+venv/
+.git/
+runs/
+data/
+train.log
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store

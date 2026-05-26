@@ -16,20 +16,25 @@ class NESOptimizer(ZOOptimizer):
         self.sigma = sigma
         self.lr = lr
 
-    def step(self, param_vector: torch.Tensor, evaluate_fn) -> tuple[torch.Tensor, float]:
+    def step(self, param_vector: torch.Tensor, evaluate_fn, evaluate_batch_fn=None) -> tuple[torch.Tensor, float]:
         eps = torch.randn((self.population,) + tuple(param_vector.shape), device=param_vector.device)
 
-        losses_plus = []
-        losses_minus = []
+        p_plus = param_vector.unsqueeze(0) + self.sigma * eps
+        p_minus = param_vector.unsqueeze(0) - self.sigma * eps
 
-        for i in range(self.population):
-            p_plus = param_vector + self.sigma * eps[i]
-            p_minus = param_vector - self.sigma * eps[i]
-            losses_plus.append(float(evaluate_fn(p_plus)))
-            losses_minus.append(float(evaluate_fn(p_minus)))
-
-        l_plus = torch.tensor(losses_plus, device=param_vector.device, dtype=torch.float32)
-        l_minus = torch.tensor(losses_minus, device=param_vector.device, dtype=torch.float32)
+        if evaluate_batch_fn is not None:
+            candidates = torch.cat([p_plus, p_minus], dim=0)
+            losses = evaluate_batch_fn(candidates).to(param_vector.device, dtype=torch.float32)
+            l_plus = losses[: self.population]
+            l_minus = losses[self.population :]
+        else:
+            losses_plus = []
+            losses_minus = []
+            for i in range(self.population):
+                losses_plus.append(float(evaluate_fn(p_plus[i])))
+                losses_minus.append(float(evaluate_fn(p_minus[i])))
+            l_plus = torch.tensor(losses_plus, device=param_vector.device, dtype=torch.float32)
+            l_minus = torch.tensor(losses_minus, device=param_vector.device, dtype=torch.float32)
         centered = (l_plus - l_minus)
 
         grad_est = torch.zeros_like(param_vector)
