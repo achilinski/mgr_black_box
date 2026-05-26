@@ -1,0 +1,98 @@
+seed: 42
+
+data:
+  images_dir: "./data_dogs"
+  extensions: [".jpg", ".jpeg", ".png", ".webp"]
+
+run:
+  output_root: "./runs"
+  # Fewer writes keep GPU training loop less interrupted.
+  save_every: 25
+  save_debug_every: 0
+
+detector:
+  backend: "ultralytics_yolo"
+  # Slightly stronger detector than yolo11n for better attack robustness.
+  model: "yolo11s.pt"
+  class_id: 16
+  conf_threshold: 0.25
+  imgsz: 640
+  device: "cuda"
+
+generator:
+  backend: "sd15_diffusers"
+  device: "cuda"
+  patch_size: 128
+  model_mode: "sd15_lcm"
+  sd15_base_model_id: "runwayml/stable-diffusion-v1-5"
+  lcm_lora_id: "latent-consistency/lcm-lora-sdv1-5"
+  sd_turbo_model_id: "stabilityai/sd-turbo"
+  # More denoising steps than 6GB profile for better texture quality.
+  num_inference_steps: 6
+  guidance_scale: 1.2
+  prompt_template: "a high quality photo of a {token}"
+  optimized_token: "texture"
+  single_token_only: true
+
+eot:
+  enabled: true
+  # Stronger EoT for better physical robustness.
+  max_rotate_deg: 15.0
+  max_translate: 0.10
+  scale_jitter: 0.12
+  brightness_jitter: 0.14
+  contrast_jitter: 0.24
+  blur_enabled: true
+  noise_std: 0.03
+
+eot3d:
+  enabled: false
+
+objective:
+  # Slightly stronger regularization than overnight_6gb to avoid token drift.
+  token_reg_weight: 0.0015
+  asr_success_threshold: 0.0
+
+train:
+  # Higher budget to let DE exploit larger search population.
+  steps: 5000
+  # Keep data throughput high for detector scoring.
+  batch_size: 8
+  # Larger universal set usually improves transfer/stability.
+  de_train_size: 64
+  # Better fitness stability under stronger EoT.
+  fitness_repeats: 4
+  # Primary T4 utilization levers for SD patch rendering and detector chunks.
+  eval_batch_size: 4
+  detector_eval_batch_size: 8
+  patch_scale: 0.22
+  random_location: true
+  placement_mode: "target_box"
+
+optimizer:
+  name: "de"
+  # Larger DE population increases global exploration and GPU work per step.
+  population: 40
+  F: 0.5
+  CR: 0.9
+  bounds: [-3.0, 3.0]
+
+validation:
+  enabled: true
+  # Less frequent, heavier validation to reduce overhead and improve signal.
+  every: 20
+  batch_size: 20
+  repeats: 3
+  use_eot: true
+  early_stop_patience: 0
+  random_location: true
+
+transfer_eval:
+  enabled: true
+  detector:
+    backend: "ultralytics_rtdetr"
+    model: "rtdetr-l.pt"
+    class_id: 16
+    conf_threshold: 0.25
+    imgsz: 640
+    device: "cuda"
