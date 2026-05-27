@@ -1,0 +1,91 @@
+seed: 42
+
+data:
+  images_dir: "./data_dogs"
+  extensions: [".jpg", ".jpeg", ".png", ".webp"]
+
+run:
+  output_root: "./runs"
+  save_every: 25
+  save_debug_every: 0
+
+detector:
+  backend: "ultralytics_yolo"
+  model: "yolo11s.pt"
+  class_id: 16
+  conf_threshold: 0.25
+  imgsz: 640
+  device: "cuda"
+
+generator:
+  # Keep fast backend to reduce CPU/PIL overhead.
+  backend: "sd15_diffusers_fast"
+  device: "cuda"
+  patch_size: 128
+  model_mode: "sd15_lcm"
+  sd15_base_model_id: "runwayml/stable-diffusion-v1-5"
+  lcm_lora_id: "latent-consistency/lcm-lora-sdv1-5"
+  sd_turbo_model_id: "stabilityai/sd-turbo"
+  # More denoising + stronger guidance for cleaner, photo-like textures.
+  num_inference_steps: 8
+  guidance_scale: 1.6
+  prompt_template: "a realistic natural texture, subtle pattern, high quality photo of a {token}"
+  optimized_token: "fabric"
+  single_token_only: true
+
+eot:
+  enabled: true
+  # Milder EoT to avoid forcing high-frequency artifact patterns.
+  max_rotate_deg: 8.0
+  max_translate: 0.05
+  scale_jitter: 0.06
+  brightness_jitter: 0.06
+  contrast_jitter: 0.12
+  blur_enabled: true
+  noise_std: 0.01
+
+eot3d:
+  enabled: false
+
+objective:
+  # Stronger regularization keeps token perturbation semantically controlled.
+  token_reg_weight: 0.004
+  asr_success_threshold: 0.0
+
+train:
+  steps: 5000
+  batch_size: 8
+  # Slightly smaller fixed DE set improves speed and can reduce over-hard artifacts.
+  de_train_size: 32
+  # Lower repeats speeds up and reduces overfitting to strong EoT.
+  fitness_repeats: 2
+  eval_batch_size: 4
+  detector_eval_batch_size: 8
+  # Slightly smaller visible patch footprint for natural appearance.
+  patch_scale: 0.22
+  random_location: true
+  placement_mode: "target_box"
+
+optimizer:
+  name: "de"
+  # Lower exploration aggressiveness for smoother visual convergence.
+  population: 24
+  F: 0.4
+  CR: 0.75
+  bounds: [-2.0, 2.0]
+
+validation:
+  enabled: true
+  every: 20
+  batch_size: 20
+  repeats: 2
+  use_eot: true
+  early_stop_patience: 0
+  random_location: true
+
+transfer_eval:
+  enabled: false
+
+metrics:
+  enabled: true
+  compare_to_clean: true
